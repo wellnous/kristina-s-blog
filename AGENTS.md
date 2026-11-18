@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Imported website
+- Keep imported page markup and interactions in each TanStack route and retain captured CSS separately to preserve source structure.
+- Preserve the source website's path names, query strings and fragments for local navigation so imported links stay on the preview origin.

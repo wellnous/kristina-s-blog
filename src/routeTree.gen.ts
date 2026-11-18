@@ -10,33 +10,89 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AclDothtmlRouteImport } from './routes/acl[.]html'
+import { Route as Blog2019ReflectionRouteImport } from './routes/blog_.2019-reflection'
+import { Route as BlogKeralaIndiaRouteImport } from './routes/blog_.kerala-india'
+import { Route as BlogRussiaRouteImport } from './routes/blog_.russia'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AclDothtmlRoute = AclDothtmlRouteImport.update({
+  id: '/acl.html',
+  path: '/acl.html',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const Blog2019ReflectionRoute = Blog2019ReflectionRouteImport.update({
+  id: '/blog_/2019-reflection',
+  path: '/blog/2019-reflection',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BlogKeralaIndiaRoute = BlogKeralaIndiaRouteImport.update({
+  id: '/blog_/kerala-india',
+  path: '/blog/kerala-india',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BlogRussiaRoute = BlogRussiaRouteImport.update({
+  id: '/blog_/russia',
+  path: '/blog/russia',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/acl.html': typeof AclDothtmlRoute
+  '/blog/2019-reflection': typeof Blog2019ReflectionRoute
+  '/blog/kerala-india': typeof BlogKeralaIndiaRoute
+  '/blog/russia': typeof BlogRussiaRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/acl.html': typeof AclDothtmlRoute
+  '/blog/2019-reflection': typeof Blog2019ReflectionRoute
+  '/blog/kerala-india': typeof BlogKeralaIndiaRoute
+  '/blog/russia': typeof BlogRussiaRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/acl.html': typeof AclDothtmlRoute
+  '/blog_/2019-reflection': typeof Blog2019ReflectionRoute
+  '/blog_/kerala-india': typeof BlogKeralaIndiaRoute
+  '/blog_/russia': typeof BlogRussiaRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/acl.html'
+    | '/blog/2019-reflection'
+    | '/blog/kerala-india'
+    | '/blog/russia'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/acl.html'
+    | '/blog/2019-reflection'
+    | '/blog/kerala-india'
+    | '/blog/russia'
+  id:
+    | '__root__'
+    | '/'
+    | '/acl.html'
+    | '/blog_/2019-reflection'
+    | '/blog_/kerala-india'
+    | '/blog_/russia'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AclDothtmlRoute: typeof AclDothtmlRoute
+  Blog2019ReflectionRoute: typeof Blog2019ReflectionRoute
+  BlogKeralaIndiaRoute: typeof BlogKeralaIndiaRoute
+  BlogRussiaRoute: typeof BlogRussiaRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +104,43 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/acl.html': {
+      id: '/acl.html'
+      path: '/acl.html'
+      fullPath: '/acl.html'
+      preLoaderRoute: typeof AclDothtmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog_/2019-reflection': {
+      id: '/blog_/2019-reflection'
+      path: '/blog/2019-reflection'
+      fullPath: '/blog/2019-reflection'
+      preLoaderRoute: typeof Blog2019ReflectionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog_/kerala-india': {
+      id: '/blog_/kerala-india'
+      path: '/blog/kerala-india'
+      fullPath: '/blog/kerala-india'
+      preLoaderRoute: typeof BlogKeralaIndiaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog_/russia': {
+      id: '/blog_/russia'
+      path: '/blog/russia'
+      fullPath: '/blog/russia'
+      preLoaderRoute: typeof BlogRussiaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AclDothtmlRoute: AclDothtmlRoute,
+  Blog2019ReflectionRoute: Blog2019ReflectionRoute,
+  BlogKeralaIndiaRoute: BlogKeralaIndiaRoute,
+  BlogRussiaRoute: BlogRussiaRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
