@@ -1,0 +1,60 @@
+[
+  {
+    "route": "/",
+    "width": 1280,
+    "ACL navigation": "pass"
+  },
+  {
+    "route": "/acl.html",
+    "width": 1280,
+    "ACL navigation": "pass"
+  },
+  {
+    "route": "/blog/russia",
+    "width": 1280,
+    "ACL navigation": "pass"
+  },
+  {
+    "route": "/blog/2019-reflection",
+    "width": 1280,
+    "ACL navigation": "pass"
+  },
+  {
+    "route": "/blog/kerala-india",
+    "width": 1280,
+    "ACL navigation": "pass"
+  },
+  {
+    "width": 1280,
+    "Russia post navigation": "pass"
+  },
+  {
+    "route": "/",
+    "width": 390,
+    "ACL navigation": "pass"
+  },
+  {
+    "route": "/acl.html",
+    "width": 390,
+    "ACL navigation": "pass"
+  },
+  {
+    "route": "/blog/russia",
+    "width": 390,
+    "ACL navigation": "pass"
+  },
+  {
+    "route": "/blog/2019-reflection",
+    "width": 390,
+    "ACL navigation": "pass"
+  },
+  {
+    "route": "/blog/kerala-india",
+    "width": 390,
+    "ACL navigation": "pass"
+  },
+  {
+    "width": 390,
+    "Russia post navigation": "pass"
+  }
+]
