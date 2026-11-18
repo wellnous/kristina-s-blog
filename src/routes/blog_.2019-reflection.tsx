@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/blog.2019-reflection.css?raw";
 
 export const Route = createFileRoute("/blog_/2019-reflection")({
-  head: () => ({ meta: [{ title: "2019 Reflection - Kristina's Blog" }] }),
+  head: () => ({ meta: [{"title": "2019 Reflection - Kristina's Blog"}, {"name": "description", "content": "Kristina reflects on the travels and experiences of 2019."}, {"property": "og:title", "content": "2019 Reflection - Kristina's Blog"}, {"property": "og:description", "content": "Kristina reflects on the travels and experiences of 2019."}, {"property": "og:type", "content": "website"}, {"name": "twitter:card", "content": "summary_large_image"}] }),
   staticData: { importedDocument: { html: { "lang": "en" }, body: { "className": "wsite-theme-light no-header-page", "data-import-document": "true", "style": { minHeight: "100%", position: "relative", height: "auto", paddingBottom: "62px" } } } },
   component: Index,
 });
@@ -68,7 +68,7 @@ function Index() {
       						</a>
               </li>
               <li className="float-left list-none relative" id="pg311200482529502094">
-                <a className={"block float-left font-[family-name:Lato,Arial,Helvetica,sans-serif] text-[14px] leading-none list-none outline-0 pt-[8px] pr-[10px] pb-[17px] pl-[10px] uppercase [&:hover]:bg-none [&:hover]:[background-position:0%_0%] [&:hover]:[background-size:auto_auto] [&:hover]:[background-repeat:repeat] [&:hover]:[background-origin:padding-box] [&:hover]:[background-clip:border-box] [&:hover]:[background-attachment:scroll] [&:hover]:bg-[#20222e] relative"} href="/aclhtml-393ad18f71020e07">
+                <a className={"block float-left font-[family-name:Lato,Arial,Helvetica,sans-serif] text-[14px] leading-none list-none outline-0 pt-[8px] pr-[10px] pb-[17px] pl-[10px] uppercase [&:hover]:bg-none [&:hover]:[background-position:0%_0%] [&:hover]:[background-size:auto_auto] [&:hover]:[background-repeat:repeat] [&:hover]:[background-origin:padding-box] [&:hover]:[background-clip:border-box] [&:hover]:[background-attachment:scroll] [&:hover]:bg-[#20222e] relative"} href="/acl.html">
       							ACL Blog
       						</a>
               </li>

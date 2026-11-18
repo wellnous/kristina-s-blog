@@ -4,8 +4,8 @@ import capturedCSS from "../styles/pages/acl.css?raw";
 
 const ImportedFont = "font" as unknown as import("react").ElementType;
 
-export const Route = createFileRoute("/acl")({
-  head: () => ({ meta: [{ title: "Kristina's Blog - Bilateral ACL Surgery" }] }),
+export const Route = createFileRoute("/acl.html")({
+  head: () => ({ meta: [{"title": "Kristina's Blog - Bilateral ACL Surgery"}, {"name": "description", "content": "Kristina’s experience of bilateral ACL surgery and recovery."}, {"property": "og:title", "content": "Kristina's Blog - Bilateral ACL Surgery"}, {"property": "og:description", "content": "Kristina’s experience of bilateral ACL surgery and recovery."}, {"property": "og:type", "content": "website"}, {"name": "twitter:card", "content": "summary_large_image"}] }),
   staticData: { importedDocument: { html: { "lang": "en" }, body: { "className": "wsite-theme-light landing-page", "data-import-document": "true", "style": { minHeight: "100%", position: "relative", height: "auto", paddingBottom: "62px" } } } },
   component: Index,
 });
@@ -71,7 +71,7 @@ function Index() {
       						</a>
               </li>
               <li className="float-left list-none relative" id="active">
-                <a className="bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-[#20222e] block float-left font-[family-name:Lato,Arial,Helvetica,sans-serif] text-[14px] leading-none list-none outline-0 pt-[8px] pr-[10px] pb-[17px] pl-[10px] uppercase relative" href="/aclhtml-393ad18f71020e07">
+                <a className="bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-[#20222e] block float-left font-[family-name:Lato,Arial,Helvetica,sans-serif] text-[14px] leading-none list-none outline-0 pt-[8px] pr-[10px] pb-[17px] pl-[10px] uppercase relative" href="/acl.html">
       							ACL Blog
       						</a>
               </li>
@@ -286,7 +286,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="429262752831659068-insideImageContainer0">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75.08%]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p577_1_orig.png" rel="lightbox[gallery429262752831659068]">
+                                            <a href="/site-assets/87c6e44a4b6efe5c.png" rel="lightbox[gallery429262752831659068]">
                                               <img className="absolute [border:0px] w-[56.31%] top-[0%] left-[21.85%]" src="/site-assets/87c6e44a4b6efe5c.png" {...({ _width: "600", _height: "800" } as any)} />
                                             </a>
                                           </div>
@@ -297,7 +297,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="429262752831659068-insideImageContainer1">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75.08%]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p578_1_orig.png" rel="lightbox[gallery429262752831659068]">
+                                            <a href="/site-assets/dbece3beb3b9d26e.png" rel="lightbox[gallery429262752831659068]">
                                               <img className="absolute [border:0px] w-[56.31%] top-[0%] left-[21.85%]" src="/site-assets/dbece3beb3b9d26e.png" {...({ _width: "600", _height: "800" } as any)} />
                                             </a>
                                           </div>
@@ -308,7 +308,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="429262752831659068-insideImageContainer2">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75.08%]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p579_orig.png" rel="lightbox[gallery429262752831659068]">
+                                            <a href="/site-assets/625611b4065c1d2a.png" rel="lightbox[gallery429262752831659068]">
                                               <img className="absolute [border:0px] w-[56.31%] top-[0%] left-[21.85%]" src="/site-assets/625611b4065c1d2a.png" {...({ _width: "600", _height: "800" } as any)} />
                                             </a>
                                           </div>
@@ -319,7 +319,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="429262752831659068-insideImageContainer3">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75.08%]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p580_orig.png" rel="lightbox[gallery429262752831659068]">
+                                            <a href="/site-assets/3d7659b4a1763f2e.png" rel="lightbox[gallery429262752831659068]">
                                               <img className="absolute [border:0px] w-[56.31%] top-[0%] left-[21.85%]" src="/site-assets/3d7659b4a1763f2e.png" {...({ _width: "600", _height: "800" } as any)} />
                                             </a>
                                           </div>
@@ -431,7 +431,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="417368271300529234-insideImageContainer0">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75.08%]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p570_1_orig.png" rel="lightbox[gallery417368271300529234]">
+                                            <a href="/site-assets/4ed9db8095270a2c.png" rel="lightbox[gallery417368271300529234]">
                                               <img className="absolute [border:0px] w-[56.31%] top-[0%] left-[21.85%]" src="/site-assets/4ed9db8095270a2c.png" {...({ _width: "600", _height: "800" } as any)} />
                                             </a>
                                           </div>
@@ -442,7 +442,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="417368271300529234-insideImageContainer1">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75.08%]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p571_1_orig.png" rel="lightbox[gallery417368271300529234]">
+                                            <a href="/site-assets/217e6fdd79e84db6.png" rel="lightbox[gallery417368271300529234]">
                                               <img className="absolute [border:0px] w-[56.31%] top-[0%] left-[21.85%]" src="/site-assets/217e6fdd79e84db6.png" {...({ _width: "600", _height: "800" } as any)} />
                                             </a>
                                           </div>
@@ -453,7 +453,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="417368271300529234-insideImageContainer2">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75.08%]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p569_1_orig.png" rel="lightbox[gallery417368271300529234]">
+                                            <a href="/site-assets/08103d3cbae17c4c.png" rel="lightbox[gallery417368271300529234]">
                                               <img className="absolute [border:0px] [width:100%] top-[0.05%] left-[0%]" src="/site-assets/08103d3cbae17c4c.png" {...({ _width: "960", _height: "720" } as any)} />
                                             </a>
                                           </div>
@@ -579,7 +579,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="299706999427617127-insideImageContainer0">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75.08%]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p556_orig.png" rel="lightbox[gallery299706999427617127]">
+                                            <a href="/site-assets/4516fd9683c72d02.png" rel="lightbox[gallery299706999427617127]">
                                               <img className="absolute [border:0px] w-[60.06%] top-[0%] left-[19.97%]" src="/site-assets/4516fd9683c72d02.png" {...({ _width: "640", _height: "800" } as any)} />
                                             </a>
                                           </div>
@@ -590,7 +590,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="299706999427617127-insideImageContainer1">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75.08%]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p554_orig.png" rel="lightbox[gallery299706999427617127]">
+                                            <a href="/site-assets/d64d5709a83e62ee.png" rel="lightbox[gallery299706999427617127]">
                                               <img className="absolute [border:0px] w-[60.06%] top-[0%] left-[19.97%]" src="/site-assets/d64d5709a83e62ee.png" {...({ _width: "640", _height: "800" } as any)} />
                                             </a>
                                           </div>
@@ -601,7 +601,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="299706999427617127-insideImageContainer2">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75.08%]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p553_orig.png" rel="lightbox[gallery299706999427617127]">
+                                            <a href="/site-assets/f3834fe0683ab2ad.png" rel="lightbox[gallery299706999427617127]">
                                               <img className="absolute [border:0px] w-[36.6%] top-[0%] left-[31.7%]" src="/site-assets/f3834fe0683ab2ad.png" {...({ _width: "390", _height: "800" } as any)} />
                                             </a>
                                           </div>
@@ -612,7 +612,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="299706999427617127-insideImageContainer3">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75.08%]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p555_orig.png" rel="lightbox[gallery299706999427617127]">
+                                            <a href="/site-assets/af0c1c0ff842a84e.png" rel="lightbox[gallery299706999427617127]">
                                               <img className="absolute [border:0px] w-[60.06%] top-[0%] left-[19.97%]" src="/site-assets/af0c1c0ff842a84e.png" {...({ _width: "640", _height: "800" } as any)} />
                                             </a>
                                           </div>
@@ -702,7 +702,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="572762369484530725-insideImageContainer0">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75%] [overflow:hidden]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p543_orig.png" rel="lightbox[gallery572762369484530725]">
+                                            <a href="/site-assets/646b992839ea0732.png" rel="lightbox[gallery572762369484530725]">
                                               <img className="absolute [border:0px] [width:100%] top-[-16.67%] left-[0%]" src="/site-assets/646b992839ea0732.png" {...({ _width: "800", _height: "800" } as any)} />
                                             </a>
                                           </div>
@@ -713,7 +713,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="572762369484530725-insideImageContainer1">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75%] [overflow:hidden]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p544_orig.png" rel="lightbox[gallery572762369484530725]">
+                                            <a href="/site-assets/c88a46ff3d46cf0c.png" rel="lightbox[gallery572762369484530725]">
                                               <img className="absolute [border:0px] [width:100%] top-[-38.89%] left-[0%]" src="/site-assets/c88a46ff3d46cf0c.png" {...({ _width: "600", _height: "800" } as any)} />
                                             </a>
                                           </div>
@@ -724,7 +724,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="572762369484530725-insideImageContainer2">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75%] [overflow:hidden]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p545_orig.png" rel="lightbox[gallery572762369484530725]">
+                                            <a href="/site-assets/05f107ffb7007d96.png" rel="lightbox[gallery572762369484530725]">
                                               <img className="absolute [border:0px] [width:100%] top-[-38.89%] left-[0%]" src="/site-assets/05f107ffb7007d96.png" {...({ _width: "600", _height: "800" } as any)} />
                                             </a>
                                           </div>
@@ -735,7 +735,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="572762369484530725-insideImageContainer3">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75%] [overflow:hidden]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p546_orig.png" rel="lightbox[gallery572762369484530725]">
+                                            <a href="/site-assets/11d89cc6b5610f3e.png" rel="lightbox[gallery572762369484530725]">
                                               <img className="absolute [border:0px] [width:100%] top-[0%] left-[0%]" src="/site-assets/11d89cc6b5610f3e.png" {...({ _width: "960", _height: "720" } as any)} />
                                             </a>
                                           </div>
@@ -746,7 +746,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="572762369484530725-insideImageContainer4">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75%] [overflow:hidden]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p547_orig.png" rel="lightbox[gallery572762369484530725]">
+                                            <a href="/site-assets/50904ab2f393d785.png" rel="lightbox[gallery572762369484530725]">
                                               <img className="absolute [border:0px] [width:100%] top-[0%] left-[0%]" src="/site-assets/50904ab2f393d785.png" {...({ _width: "960", _height: "720" } as any)} />
                                             </a>
                                           </div>
@@ -800,7 +800,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="254492607465798597-insideImageContainer0">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75%] [overflow:hidden]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p538_orig.png" rel="lightbox[gallery254492607465798597]">
+                                            <a href="/site-assets/f137b11a4415d515.png" rel="lightbox[gallery254492607465798597]">
                                               <img className="absolute [border:0px] [width:100%] top-[-38.89%] left-[0%]" src="/site-assets/f137b11a4415d515.png" {...({ _width: "600", _height: "800" } as any)} />
                                             </a>
                                           </div>
@@ -811,7 +811,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="254492607465798597-insideImageContainer1">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75%] [overflow:hidden]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p539_orig.png" rel="lightbox[gallery254492607465798597]">
+                                            <a href="/site-assets/7a8fa5d808cdc908.png" rel="lightbox[gallery254492607465798597]">
                                               <img className="absolute [border:0px] [width:100%] top-[-38.89%] left-[0%]" src="/site-assets/7a8fa5d808cdc908.png" {...({ _width: "600", _height: "800" } as any)} />
                                             </a>
                                           </div>
@@ -865,7 +865,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="786665257809137274-insideImageContainer0">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75%] [overflow:hidden]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p534_orig.png" rel="lightbox[gallery786665257809137274]">
+                                            <a href="/site-assets/57fde5c75b333c13.png" rel="lightbox[gallery786665257809137274]">
                                               <img className="absolute [border:0px] [width:100%] top-[-38.89%] left-[0%]" src="/site-assets/57fde5c75b333c13.png" {...({ _width: "600", _height: "800" } as any)} />
                                             </a>
                                           </div>
@@ -876,7 +876,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="786665257809137274-insideImageContainer1">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75%] [overflow:hidden]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p535_orig.png" rel="lightbox[gallery786665257809137274]">
+                                            <a href="/site-assets/3ad34fb1b89e05ba.png" rel="lightbox[gallery786665257809137274]">
                                               <img className="absolute [border:0px] [width:100%] top-[-38.89%] left-[0%]" src="/site-assets/3ad34fb1b89e05ba.png" {...({ _width: "600", _height: "800" } as any)} />
                                             </a>
                                           </div>
@@ -930,7 +930,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="335210555595418786-insideImageContainer0">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75%] [overflow:hidden]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p528_orig.png" rel="lightbox[gallery335210555595418786]">
+                                            <a href="/site-assets/c92ede61f41ba611.png" rel="lightbox[gallery335210555595418786]">
                                               <img className="absolute [border:0px] [width:100%] top-[-38.89%] left-[0%]" src="/site-assets/c92ede61f41ba611.png" {...({ _width: "600", _height: "800" } as any)} />
                                             </a>
                                           </div>
@@ -941,7 +941,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="335210555595418786-insideImageContainer1">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75%] [overflow:hidden]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p529_orig.png" rel="lightbox[gallery335210555595418786]">
+                                            <a href="/site-assets/3bf9dd39a39ad24f.png" rel="lightbox[gallery335210555595418786]">
                                               <img className="absolute [border:0px] [width:100%] top-[-2.85%] left-[0%]" src="/site-assets/3bf9dd39a39ad24f.png" {...({ _width: "960", _height: "761" } as any)} />
                                             </a>
                                           </div>
@@ -952,7 +952,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="335210555595418786-insideImageContainer2">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75%] [overflow:hidden]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p530_orig.png" rel="lightbox[gallery335210555595418786]">
+                                            <a href="/site-assets/3cac87bf227f516d.png" rel="lightbox[gallery335210555595418786]">
                                               <img className="absolute [border:0px] [width:100%] top-[-38.89%] left-[0%]" src="/site-assets/3cac87bf227f516d.png" {...({ _width: "600", _height: "800" } as any)} />
                                             </a>
                                           </div>
@@ -1006,7 +1006,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="376950574659058600-insideImageContainer0">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75%] [overflow:hidden]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p442_orig.png" rel="lightbox[gallery376950574659058600]">
+                                            <a href="/site-assets/de7e02e3961e632d.png" rel="lightbox[gallery376950574659058600]">
                                               <img className="absolute [border:0px] [width:100%] top-[-38.89%] left-[0%]" src="/site-assets/de7e02e3961e632d.png" {...({ _width: "600", _height: "800" } as any)} />
                                             </a>
                                           </div>
@@ -1017,7 +1017,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="376950574659058600-insideImageContainer1">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75%] [overflow:hidden]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p443_orig.png" rel="lightbox[gallery376950574659058600]">
+                                            <a href="/site-assets/0674a7990eafd494.png" rel="lightbox[gallery376950574659058600]">
                                               <img className="absolute [border:0px] [width:100%] top-[0%] left-[0%]" src="/site-assets/0674a7990eafd494.png" {...({ _width: "960", _height: "720" } as any)} />
                                             </a>
                                           </div>
@@ -1028,7 +1028,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="376950574659058600-insideImageContainer2">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75%] [overflow:hidden]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p444_orig.png" rel="lightbox[gallery376950574659058600]">
+                                            <a href="/site-assets/ae3180c45d822406.png" rel="lightbox[gallery376950574659058600]">
                                               <img className="absolute [border:0px] [width:100%] top-[0%] left-[0%]" src="/site-assets/ae3180c45d822406.png" {...({ _width: "960", _height: "720" } as any)} />
                                             </a>
                                           </div>
@@ -1039,7 +1039,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="376950574659058600-insideImageContainer3">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75%] [overflow:hidden]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p445_orig.png" rel="lightbox[gallery376950574659058600]">
+                                            <a href="/site-assets/bf54dacd6387bd13.png" rel="lightbox[gallery376950574659058600]">
                                               <img className="absolute [border:0px] [width:100%] top-[-38.89%] left-[0%]" src="/site-assets/bf54dacd6387bd13.png" {...({ _width: "600", _height: "800" } as any)} />
                                             </a>
                                           </div>
@@ -1050,7 +1050,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="376950574659058600-insideImageContainer4">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75%] [overflow:hidden]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p446_orig.png" rel="lightbox[gallery376950574659058600]">
+                                            <a href="/site-assets/c47e572f6e75def7.png" rel="lightbox[gallery376950574659058600]">
                                               <img className="absolute [border:0px] [width:100%] top-[-38.89%] left-[0%]" src="/site-assets/c47e572f6e75def7.png" {...({ _width: "600", _height: "800" } as any)} />
                                             </a>
                                           </div>
@@ -1104,7 +1104,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="640226112158426469-insideImageContainer0">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75%] [overflow:hidden]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p440_orig.png" rel="lightbox[gallery640226112158426469]">
+                                            <a href="/site-assets/3bc8b2067801bccc.png" rel="lightbox[gallery640226112158426469]">
                                               <img className="absolute [border:0px] [width:100%] top-[-38.89%] left-[0%]" src="/site-assets/3bc8b2067801bccc.png" {...({ _width: "600", _height: "800" } as any)} />
                                             </a>
                                           </div>
@@ -1158,7 +1158,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="996791453627098199-insideImageContainer0">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75%] [overflow:hidden]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p432_orig.png" rel="lightbox[gallery996791453627098199]">
+                                            <a href="/site-assets/a34dd2722a6e8b1f.png" rel="lightbox[gallery996791453627098199]">
                                               <img className="absolute [border:0px] [width:100%] top-[0%] left-[0%]" src="/site-assets/a34dd2722a6e8b1f.png" {...({ _width: "960", _height: "720" } as any)} />
                                             </a>
                                           </div>
@@ -1169,7 +1169,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="996791453627098199-insideImageContainer1">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75%] [overflow:hidden]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p426_orig.png" rel="lightbox[gallery996791453627098199]">
+                                            <a href="/site-assets/841d2230625000af.png" rel="lightbox[gallery996791453627098199]">
                                               <img className="absolute [border:0px] [width:100%] top-[-38.89%] left-[0%]" src="/site-assets/841d2230625000af.png" {...({ _width: "600", _height: "800" } as any)} />
                                             </a>
                                           </div>
@@ -1180,7 +1180,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="996791453627098199-insideImageContainer2">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75%] [overflow:hidden]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p427_orig.png" rel="lightbox[gallery996791453627098199]">
+                                            <a href="/site-assets/360c56283f0826ab.png" rel="lightbox[gallery996791453627098199]">
                                               <img className="absolute [border:0px] [width:100%] top-[-38.89%] left-[0%]" src="/site-assets/360c56283f0826ab.png" {...({ _width: "600", _height: "800" } as any)} />
                                             </a>
                                           </div>
@@ -1191,7 +1191,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="996791453627098199-insideImageContainer3">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75%] [overflow:hidden]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p430_orig.png" rel="lightbox[gallery996791453627098199]">
+                                            <a href="/site-assets/d05eba77a0652a46.png" rel="lightbox[gallery996791453627098199]">
                                               <img className="absolute [border:0px] [width:100%] top-[-38.89%] left-[0%]" src="/site-assets/d05eba77a0652a46.png" {...({ _width: "600", _height: "800" } as any)} />
                                             </a>
                                           </div>
@@ -1202,7 +1202,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="996791453627098199-insideImageContainer4">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75%] [overflow:hidden]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p428_orig.png" rel="lightbox[gallery996791453627098199]">
+                                            <a href="/site-assets/d29f55f4aee5a572.png" rel="lightbox[gallery996791453627098199]">
                                               <img className="absolute [border:0px] [width:100%] top-[-38.89%] left-[0%]" src="/site-assets/d29f55f4aee5a572.png" {...({ _width: "600", _height: "800" } as any)} />
                                             </a>
                                           </div>
@@ -1213,7 +1213,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="996791453627098199-insideImageContainer5">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75%] [overflow:hidden]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p431_orig.png" rel="lightbox[gallery996791453627098199]">
+                                            <a href="/site-assets/02fd09692d33a1cf.png" rel="lightbox[gallery996791453627098199]">
                                               <img className="absolute [border:0px] [width:100%] top-[-38.89%] left-[0%]" src="/site-assets/02fd09692d33a1cf.png" {...({ _width: "600", _height: "800" } as any)} />
                                             </a>
                                           </div>
@@ -1224,7 +1224,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="996791453627098199-insideImageContainer6">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75%] [overflow:hidden]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p429_orig.png" rel="lightbox[gallery996791453627098199]">
+                                            <a href="/site-assets/ae05b3b8d87fafb9.png" rel="lightbox[gallery996791453627098199]">
                                               <img className="absolute [border:0px] [width:100%] top-[-38.89%] left-[0%]" src="/site-assets/ae05b3b8d87fafb9.png" {...({ _width: "600", _height: "800" } as any)} />
                                             </a>
                                           </div>
@@ -1278,7 +1278,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="185292806609810105-insideImageContainer0">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75%] [overflow:hidden]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p414_orig.png" rel="lightbox[gallery185292806609810105]">
+                                            <a href="/site-assets/ff0f71d838e13e26.png" rel="lightbox[gallery185292806609810105]">
                                               <img className="absolute [border:0px] [width:100%] top-[0%] left-[0%]" src="/site-assets/ff0f71d838e13e26.png" {...({ _width: "960", _height: "720" } as any)} />
                                             </a>
                                           </div>
@@ -1289,7 +1289,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="185292806609810105-insideImageContainer1">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75%] [overflow:hidden]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p410_orig.png" rel="lightbox[gallery185292806609810105]">
+                                            <a href="/site-assets/5eba8bf1963df669.png" rel="lightbox[gallery185292806609810105]">
                                               <img className="absolute [border:0px] [width:100%] top-[-38.89%] left-[0%]" src="/site-assets/5eba8bf1963df669.png" {...({ _width: "600", _height: "800" } as any)} />
                                             </a>
                                           </div>
@@ -1300,7 +1300,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="185292806609810105-insideImageContainer2">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75%] [overflow:hidden]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p411_orig.png" rel="lightbox[gallery185292806609810105]">
+                                            <a href="/site-assets/c845597e67071deb.png" rel="lightbox[gallery185292806609810105]">
                                               <img className="absolute [border:0px] [width:100%] top-[-38.89%] left-[0%]" src="/site-assets/c845597e67071deb.png" {...({ _width: "600", _height: "800" } as any)} />
                                             </a>
                                           </div>
@@ -1311,7 +1311,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="185292806609810105-insideImageContainer3">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75%] [overflow:hidden]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p412_orig.png" rel="lightbox[gallery185292806609810105]">
+                                            <a href="/site-assets/6e6c5293a64bf997.png" rel="lightbox[gallery185292806609810105]">
                                               <img className="absolute [border:0px] [width:100%] top-[-38.89%] left-[0%]" src="/site-assets/6e6c5293a64bf997.png" {...({ _width: "600", _height: "800" } as any)} />
                                             </a>
                                           </div>
@@ -1322,7 +1322,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="185292806609810105-insideImageContainer4">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75%] [overflow:hidden]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p415_orig.png" rel="lightbox[gallery185292806609810105]">
+                                            <a href="/site-assets/da724fb4e8d4aa93.png" rel="lightbox[gallery185292806609810105]">
                                               <img className="absolute [border:0px] [width:100%] top-[-38.89%] left-[0%]" src="/site-assets/da724fb4e8d4aa93.png" {...({ _width: "600", _height: "800" } as any)} />
                                             </a>
                                           </div>
@@ -1333,7 +1333,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="185292806609810105-insideImageContainer5">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75%] [overflow:hidden]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p417_orig.png" rel="lightbox[gallery185292806609810105]">
+                                            <a href="/site-assets/38ec7da7bcde0395.png" rel="lightbox[gallery185292806609810105]">
                                               <img className="absolute [border:0px] [width:100%] top-[-38.89%] left-[0%]" src="/site-assets/38ec7da7bcde0395.png" {...({ _width: "600", _height: "800" } as any)} />
                                             </a>
                                           </div>
@@ -1344,7 +1344,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="185292806609810105-insideImageContainer6">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75%] [overflow:hidden]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p413_orig.png" rel="lightbox[gallery185292806609810105]">
+                                            <a href="/site-assets/3413dd981846e133.png" rel="lightbox[gallery185292806609810105]">
                                               <img className="absolute [border:0px] [width:100%] top-[-38.89%] left-[0%]" src="/site-assets/3413dd981846e133.png" {...({ _width: "600", _height: "800" } as any)} />
                                             </a>
                                           </div>
@@ -1355,7 +1355,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="185292806609810105-insideImageContainer7">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75%] [overflow:hidden]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p416_orig.png" rel="lightbox[gallery185292806609810105]">
+                                            <a href="/site-assets/fcace9f78553eaf0.png" rel="lightbox[gallery185292806609810105]">
                                               <img className="absolute [border:0px] [width:100%] top-[-38.89%] left-[0%]" src="/site-assets/fcace9f78553eaf0.png" {...({ _width: "600", _height: "800" } as any)} />
                                             </a>
                                           </div>
@@ -1417,7 +1417,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="778417431132817519-insideImageContainer0">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75%] [overflow:hidden]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p406_orig.png" rel="lightbox[gallery778417431132817519]">
+                                            <a href="/site-assets/a813107017e3a92b.png" rel="lightbox[gallery778417431132817519]">
                                               <img className="absolute [border:0px] [width:100%] top-[-38.89%] left-[0%]" src="/site-assets/a813107017e3a92b.png" {...({ _width: "600", _height: "800" } as any)} />
                                             </a>
                                           </div>
@@ -1428,7 +1428,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="778417431132817519-insideImageContainer1">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75%] [overflow:hidden]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/p407_orig.png" rel="lightbox[gallery778417431132817519]">
+                                            <a href="/site-assets/d5da0ab3f73fe87d.png" rel="lightbox[gallery778417431132817519]">
                                               <img className="absolute [border:0px] [width:100%] top-[0%] left-[0%]" src="/site-assets/d5da0ab3f73fe87d.png" {...({ _width: "960", _height: "720" } as any)} />
                                             </a>
                                           </div>
@@ -1482,7 +1482,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="336558448961886577-insideImageContainer0">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75%] [overflow:hidden]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/20190304-160407_orig.jpg" rel="lightbox[gallery336558448961886577]" title="Right after the first falll">
+                                            <a href="/site-assets/204994891e0dbe88.jpg" rel="lightbox[gallery336558448961886577]" title="Right after the first falll">
                                               <img className="absolute [border:0px] [width:100%] top-[-38.89%] left-[0%]" src="/site-assets/204994891e0dbe88.jpg" {...({ _width: "600", _height: "800" } as any)} />
                                             </a>
                                           </div>
@@ -1493,7 +1493,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="336558448961886577-insideImageContainer1">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75%] [overflow:hidden]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/img-20190303-wa0013_orig.jpeg" rel="lightbox[gallery336558448961886577]" title="Refusing to be inured!">
+                                            <a href="/site-assets/bf7b44035343257c.jpg" rel="lightbox[gallery336558448961886577]" title="Refusing to be inured!">
                                               <img className="absolute [border:0px] [width:100%] top-[-68.52%] left-[0%]" src="/site-assets/bf7b44035343257c.jpg" {...({ _width: "450", _height: "800" } as any)} />
                                             </a>
                                           </div>
@@ -1504,7 +1504,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="336558448961886577-insideImageContainer2">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75%] [overflow:hidden]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/screenshot-20190413-200548-sports_orig.jpg" rel="lightbox[gallery336558448961886577]" title="Where it all went wrong">
+                                            <a href="/site-assets/9e5d744c5b2e7a4e.jpg" rel="lightbox[gallery336558448961886577]" title="Where it all went wrong">
                                               <img className="absolute [border:0px] [width:100%] top-[-87.1%] left-[0%]" src="/site-assets/9e5d744c5b2e7a4e.jpg" {...({ _width: "389", _height: "800" } as any)} />
                                             </a>
                                           </div>
@@ -1515,7 +1515,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="336558448961886577-insideImageContainer3">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75%] [overflow:hidden]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/20190409-110427_orig.jpg" rel="lightbox[gallery336558448961886577]" title="Right Knee, missing ACL!!">
+                                            <a href="/site-assets/cf8cb08a1314e344.jpg" rel="lightbox[gallery336558448961886577]" title="Right Knee, missing ACL!!">
                                               <img className="absolute [border:0px] [width:100%] top-[0%] left-[0%]" src="/site-assets/cf8cb08a1314e344.jpg" {...({ _width: "800", _height: "600" } as any)} />
                                             </a>
                                           </div>
@@ -1526,7 +1526,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="336558448961886577-insideImageContainer4">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75%] [overflow:hidden]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/20190409-110430_orig.jpg" rel="lightbox[gallery336558448961886577]" title="Right knee - missing ACL! Odema, MCL damage ">
+                                            <a href="/site-assets/ca7a8fb22a62500a.jpg" rel="lightbox[gallery336558448961886577]" title="Right knee - missing ACL! Odema, MCL damage ">
                                               <img className="absolute [border:0px] [width:100%] top-[0%] left-[0%]" src="/site-assets/ca7a8fb22a62500a.jpg" {...({ _width: "800", _height: "600" } as any)} />
                                             </a>
                                           </div>
@@ -1537,7 +1537,7 @@ function Index() {
                                       <div style={{ position: "relative", margin: "5px" }} id="336558448961886577-insideImageContainer5">
                                         <div className="galleryImageHolder relative [width:100%] [padding:0px_0px_75%] [overflow:hidden]">
                                           <div className="galleryInnerImageHolder">
-                                            <a href="/uploads/4/4/9/7/44972807/20190409-110501_orig.jpg" rel="lightbox[gallery336558448961886577]" title="Left knee - missing ACL, MCL damage and oedema!!">
+                                            <a href="/site-assets/bb7e3f3306cee71d.jpg" rel="lightbox[gallery336558448961886577]" title="Left knee - missing ACL, MCL damage and oedema!!">
                                               <img className="absolute [border:0px] [width:100%] top-[0%] left-[0%]" src="/site-assets/bb7e3f3306cee71d.jpg" {...({ _width: "800", _height: "600" } as any)} />
                                             </a>
                                           </div>
