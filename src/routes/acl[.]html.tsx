@@ -1,13 +1,13 @@
 import type { CSSProperties } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/acl.css?raw";
+import { RecoveryPage } from "@/components/journal";
 
 const ImportedFont = "font" as unknown as import("react").ElementType;
 
 export const Route = createFileRoute("/acl.html")({
   head: () => ({ meta: [{"title": "Kristina's Blog - Bilateral ACL Surgery"}, {"name": "description", "content": "Kristina’s experience of bilateral ACL surgery and recovery."}, {"property": "og:title", "content": "Kristina's Blog - Bilateral ACL Surgery"}, {"property": "og:description", "content": "Kristina’s experience of bilateral ACL surgery and recovery."}, {"property": "og:type", "content": "website"}, {"name": "twitter:card", "content": "summary_large_image"}] }),
-  staticData: { importedDocument: { html: { "lang": "en" }, body: { "className": "wsite-theme-light landing-page", "data-import-document": "true", "style": { minHeight: "100%", position: "relative", height: "auto", paddingBottom: "62px" } } } },
-  component: Index,
+  component: RecoveryPage,
 });
 
 function Index() {

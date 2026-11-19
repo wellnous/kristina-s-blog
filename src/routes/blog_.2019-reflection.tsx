@@ -1,11 +1,17 @@
 import { createFileRoute } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/blog.2019-reflection.css?raw";
+import { StoryPage } from "@/components/journal";
+import { travelEntries } from "@/data/journal";
 
 export const Route = createFileRoute("/blog_/2019-reflection")({
   head: () => ({ meta: [{"title": "2019 Reflection - Kristina's Blog"}, {"name": "description", "content": "Kristina reflects on the travels and experiences of 2019."}, {"property": "og:title", "content": "2019 Reflection - Kristina's Blog"}, {"property": "og:description", "content": "Kristina reflects on the travels and experiences of 2019."}, {"property": "og:type", "content": "website"}, {"name": "twitter:card", "content": "summary_large_image"}] }),
-  staticData: { importedDocument: { html: { "lang": "en" }, body: { "className": "wsite-theme-light no-header-page", "data-import-document": "true", "style": { minHeight: "100%", position: "relative", height: "auto", paddingBottom: "62px" } } } },
-  component: Index,
+  component: ReflectionStory,
 });
+
+function ReflectionStory() {
+  const entry = travelEntries.find(e => e.slug === "2019-reflection");
+  return entry ? <StoryPage entry={entry}/> : null;
+}
 
 function Index() {
   return (

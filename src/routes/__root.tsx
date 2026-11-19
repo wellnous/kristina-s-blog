@@ -13,6 +13,7 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
+import { JournalHeader, JournalFooter } from "@/components/journal";
 
 function NotFoundComponent() {
   return (
@@ -84,12 +85,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "Kristina's Blog" },
       { name: "description", content: "Travel stories and personal reflections from Kristina." },
-      { name: "author", content: "Lovable" },
+      { name: "author", content: "Kristina" },
       { property: "og:title", content: "Kristina's Blog" },
       { property: "og:description", content: "Travel stories and personal reflections from Kristina." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:site", content: "@Lovable" },
     ],
     links: [
       {
@@ -97,6 +97,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         href: appCss,
       },
       { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" },
     ],
   }),
   shellComponent: RootShell,
@@ -136,7 +137,9 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-      <Outlet />
+      <JournalHeader />
+      <main><Outlet /></main>
+      <JournalFooter />
     </QueryClientProvider>
   );
 }
