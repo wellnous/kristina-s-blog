@@ -1,13 +1,19 @@
 import { createFileRoute } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/blog.russia.css?raw";
+import { StoryPage } from "@/components/journal";
+import { travelEntries } from "@/data/journal";
 
 const ImportedFont = "font" as unknown as import("react").ElementType;
 
 export const Route = createFileRoute("/blog_/russia")({
   head: () => ({ meta: [{"title": "Russia - Kristina's Blog"}, {"name": "description", "content": "Kristina’s travel diary and photographs from Russia."}, {"property": "og:title", "content": "Russia - Kristina's Blog"}, {"property": "og:description", "content": "Kristina’s travel diary and photographs from Russia."}, {"property": "og:type", "content": "website"}, {"name": "twitter:card", "content": "summary_large_image"}] }),
-  staticData: { importedDocument: { html: { "lang": "en" }, body: { "className": "wsite-theme-light no-header-page", "data-import-document": "true", "style": { minHeight: "100%", position: "relative", height: "auto", paddingBottom: "62px" } } } },
-  component: Index,
+  component: RussiaStory,
 });
+
+function RussiaStory() {
+  const entry = travelEntries.find(e => e.slug === "russia");
+  return entry ? <StoryPage entry={entry}/> : null;
+}
 
 function Index() {
   return (

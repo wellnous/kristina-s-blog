@@ -1,13 +1,13 @@
 import type { CSSProperties } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/index.css?raw";
+import { JournalHome } from "@/components/journal";
 
 const ImportedFont = "font" as unknown as import("react").ElementType;
 
 export const Route = createFileRoute("/")({
   head: () => ({ meta: [{"title": "Kristina's Blog - Blog"}, {"name": "description", "content": "Travel stories, photographs and personal reflections from Kristina."}, {"property": "og:title", "content": "Kristina's Blog - Blog"}, {"property": "og:description", "content": "Travel stories, photographs and personal reflections from Kristina."}, {"property": "og:type", "content": "website"}, {"name": "twitter:card", "content": "summary_large_image"}] }),
-  staticData: { importedDocument: { html: { "lang": "en" }, body: { "className": "wsite-theme-light no-header-page", "data-import-document": "true", "data-site-import-popup-incomplete": "document-menu-budget", "data-site-import-responsive-incomplete": "scroll", "data-site-import-scroll-incomplete": "budget", "style": { minHeight: "100%", position: "relative", height: "auto", paddingBottom: "62px" } } } },
-  component: Index,
+  component: JournalHome,
 });
 
 function Index() {

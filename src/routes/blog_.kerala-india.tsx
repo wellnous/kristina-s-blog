@@ -1,11 +1,17 @@
 import { createFileRoute } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/blog.kerala-india.css?raw";
+import { StoryPage } from "@/components/journal";
+import { travelEntries } from "@/data/journal";
 
 export const Route = createFileRoute("/blog_/kerala-india")({
   head: () => ({ meta: [{"title": "Kerala, India - Kristina's Blog"}, {"name": "description", "content": "Kristina’s travel diary and photographs from Kerala, India."}, {"property": "og:title", "content": "Kerala, India - Kristina's Blog"}, {"property": "og:description", "content": "Kristina’s travel diary and photographs from Kerala, India."}, {"property": "og:type", "content": "website"}, {"name": "twitter:card", "content": "summary_large_image"}] }),
-  staticData: { importedDocument: { html: { "lang": "en" }, body: { "className": "wsite-theme-light no-header-page", "data-import-document": "true", "style": { minHeight: "100%", position: "relative", height: "auto", paddingBottom: "62px" } } } },
-  component: Index,
+  component: KeralaStory,
 });
+
+function KeralaStory() {
+  const entry = travelEntries.find(e => e.slug === "kerala-india");
+  return entry ? <StoryPage entry={entry}/> : null;
+}
 
 function Index() {
   return (
