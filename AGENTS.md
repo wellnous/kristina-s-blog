@@ -32,3 +32,8 @@ use the editor.
 ## Imported website
 - Keep imported page markup and interactions in each TanStack route and retain captured CSS separately to preserve source structure.
 - Preserve the source website's path names, query strings and fragments for local navigation so imported links stay on the preview origin.
+
+## Travel journal redesign
+- Keep a static, browser-safe journal catalogue extracted from original posts; this preserves the complete writing without requiring a backend.
+- Retain captured source CSS separately and use shared reading and browsing components on the original URL paths; this keeps the redesign consistent and old links usable.
+- Store recovered original media as asset pointers and keep image order within each post; this avoids unrelated replacements and preserves narrative context.
