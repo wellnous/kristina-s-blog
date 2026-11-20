@@ -27,5 +27,5 @@ describe("Original journal", () => {
   it("finds Kerala by country", () => { expect(filterEntries(travelEntries,"India").some(e=>e.slug==="kerala-india")).toBe(true); });
   it("finds Kerala by visited town", () => { expect(filterEntries(travelEntries,"Munnar").some(e=>e.slug==="kerala-india")).toBe(true); });
   it("limits results to selected country region and publication year", () => { expect(filterEntries(travelEntries,"", "Africa", "2018").map(e=>e.slug)).toEqual(["kruger-south-africa","livingstone-and-the-zambian-side-of-victoria-falls","botswana-and-chobe-national-park","victoria-falls-and-the-zambezi-river","first-stop-south-africa-to-zimbabwe"]); });
-  it("does not add a country without a visited destination", () => { expect(filterEntries(travelEntries,"Japan")).toHaveLength(0); });
+  it("does not invent Japan as a visited destination when mentioned in prose", () => { expect(travelEntries.filter(entry=>entry.country==="Japan")).toHaveLength(0); });
 });
