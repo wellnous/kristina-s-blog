@@ -1,4 +1,7 @@
 # Kristina's Blog
+- [x] Batch 2: import five Iceland and six Rome entries, with original photos and typo-only proofreading.
+- [x] Combine Bulgaria skiing into one story and simplify travel titles to places or attractions while retaining old links.
+- [x] Verify Batch 2 search, individual trip navigation, Bulgaria anchors and photo viewing on desktop and phone.
 - [x] Batch 1: import individual Canada road trip and Bulgaria skiing posts with original photos and typo-only proofreading.
 - [x] Add story table of contents, sticky jump bar and trip previous/next navigation.
 - [x] Build modern travel browsing, search and chronological timeline from the original 25 entries.
