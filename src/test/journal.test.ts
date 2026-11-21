@@ -1,23 +1,25 @@
 import { describe, expect, it } from "vitest";
 import { filterEntries, journal, travelEntries, recoveryEntries, tripEntries, storySections } from "@/data/journal";
 describe("Original journal", () => {
-  it("retains the original 25 and adds ten Batch 1 travel entries", () => { expect(travelEntries).toHaveLength(35); });
+  it("retains 25 originals, six Canada posts, one Bulgaria story and eleven Batch 2 posts", () => { expect(travelEntries).toHaveLength(43); });
   it("retains all 18 ACL entries", () => { expect(recoveryEntries).toHaveLength(18); });
-  it("keeps all 434 original photographs and 74 Batch 1 photographs", () => { expect(journal.reduce((sum,e)=>sum+e.photoCount,0)).toBe(508); });
+  it("keeps 434 original, 74 Batch 1 and 38 Batch 2 photographs", () => { expect(journal.reduce((sum,e)=>sum+e.photoCount,0)).toBe(546); });
   it("keeps all six Canada posts separate and in original trip order", () => {
     const entry=travelEntries.find(e=>e.slug==="canada-day-1");
     expect(entry).toBeDefined();
     if(!entry) return;
     expect(tripEntries(entry).map(e=>e.slug)).toEqual(["canada-day-1","canada-part-2-kananaskis-to-banff","banff-to-jasper-via-lake-louise","canada-wildlife-in-jasper","canada-part-5-jasper-back-to-banff","canada-part-6-calgary-flames"]);
   });
-  it("keeps Bulgaria and all three skiing days separate", () => {
+  it("combines Bulgaria and all three skiing days into one destination story", () => {
     const entry=travelEntries.find(e=>e.slug==="bulgaria");
     expect(entry).toBeDefined();
     if(!entry) return;
-    expect(tripEntries(entry).map(e=>e.slug)).toEqual(["bulgaria","so-skiing","day-2-of-skiing","last-day-of-skiing"]);
+    expect(travelEntries.filter(e=>e.country==="Bulgaria")).toHaveLength(1);
+    expect(entry.photoCount).toBe(3);
+    expect(entry.aliases?.map(alias=>alias.slug)).toEqual(["so-skiing","day-2-of-skiing","last-day-of-skiing"]);
   });
   it("makes every original block reachable without inventing photos", () => {
-    const entry=travelEntries.find(e=>e.slug==="last-day-of-skiing");
+    const entry=travelEntries.find(e=>e.slug==="day-45-homeward-bound");
     expect(entry).toBeDefined();
     if(!entry) return;
     expect(entry.photoCount).toBe(0);

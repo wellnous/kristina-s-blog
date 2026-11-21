@@ -16,7 +16,7 @@ export function storySections(entry: JournalEntry) {
   let textNumber = 0;
   let galleryNumber = 0;
   return entry.blocks.map((block, index) => {
-    const photo = block.type === "images";
+    const photo = block.type === "images" || block.type === "gallery";
     if (photo) galleryNumber++; else textNumber++;
     const plain = (block.html ?? "").replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/\s+/g, " ").trim();
     const heading = (block.html ?? "").match(/<(?:h[2-4]|u)[^>]*>(.*?)<\/(?:h[2-4]|u)>/i)?.[1]?.replace(/<[^>]+>/g, "");
