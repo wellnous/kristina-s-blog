@@ -39,3 +39,4 @@ use the editor.
 - Store recovered original media as asset pointers and keep image order within each post; this avoids unrelated replacements and preserves narrative context.
 - Derive reading anchors from catalogue blocks and explicit series order from the original trip sequence; navigation stays deterministic without changing the writing or treating publication dates as trip-day order.
 - Keep merged-story aliases in the catalogue and redirect former slugs to their original chapter anchors; consolidated trips remain reachable through old links.
+- Separate journal story lookup from browsing collections; category-specific lists must not break original story URLs.

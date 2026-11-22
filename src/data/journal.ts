@@ -2,7 +2,9 @@ import entries from "./journal.json";
 
 export type JournalEntry = (typeof entries)[number] & { series?: string; seriesOrder?: number };
 export const journal = entries;
-export const travelEntries = journal.filter(entry => entry.category === "travel");
+export const journalStories = journal.filter(entry => entry.category === "travel");
+export const travelEntries = journalStories.filter(entry => entry.kind !== "reflection");
+export const reflectionEntries = journalStories.filter(entry => entry.kind === "reflection");
 export const recoveryEntries = journal.filter(entry => entry.category === "acl");
 export const regions = ["All places", "Europe", "Asia", "Africa", "Americas"];
 export function filterEntries(items: JournalEntry[], query = "", region = "All places", year = "All years") {

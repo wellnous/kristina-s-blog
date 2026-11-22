@@ -628,7 +628,11 @@
     "blocks": [
       {
         "type": "text",
-        "html": "<div><span>My whole june was taken up by my rehabilitation following my bilateral ACL reconstruction (separate blog above). However, I have managed to fit in some fun things. 2 concerts and a glamping trip. </span><br/><br/><span></span> <span>Both concerts were in the Principality stadium in Cardiff. The first was Spire Girls. This was 3 days after my surgery, so I couldn’t walk very well, and had my crutches. It actually worked out pretty well as we were given accessibility access to the station, which meant we were able to catch the first train home :)</span><br/><span></span> <span>I used my crutches for the second concert, P!nk, which provided the same benefit. </span><br/><span></span> <span>Spire girls were actually very good. We were sat to the left hand side right by the press area. I was perched on the tables with my legs draped over. Due to sound issues at the previous concert in Dublin, they kept the roof open, which of course meant it was guaranteed to rain. The standing area was sopping, such a pity. But the concert was actually very good and they put on a decent show. </span><br/><span></span> <span>Pink was epic, touring her new album. Her voice, the performance and the acrobatics were just spectacular. This is the second time we had seen her, and she didn’t disappoint. The stadium roof was closed, and despite both concerts being sold out, pink seemed so much fuller. Packed in fact, but great atmosphere. </span><br/><br/>Spice Girls<br/><span></span></div>"
+        "html": "<p>My whole June was taken up by my rehabilitation following my bilateral ACL reconstruction (separate blog above). However, I have managed to fit in some fun things. 2 concerts and a glamping trip.</p>"
+      },
+      {
+        "type": "text",
+        "html": "<h2>Spice Girls</h2><p>Both concerts were in the Principality stadium in Cardiff. The first was Spice Girls. This was 3 days after my surgery, so I couldn’t walk very well, and had my crutches. It actually worked out pretty well as we were given accessibility access to the station, which meant we were able to catch the first train home :)</p><p>Spice Girls were actually very good. We were sat to the left hand side right by the press area. I was perched on the tables with my legs draped over. Due to sound issues at the previous concert in Dublin, they kept the roof open, which of course meant it was guaranteed to rain. The standing area was sopping, such a pity. But the concert was actually very good and they put on a decent show.</p>"
       },
       {
         "type": "gallery",
@@ -640,7 +644,7 @@
       },
       {
         "type": "text",
-        "html": "<div>P!nk</div>"
+        "html": "<h2>P!nk</h2><p>I used my crutches for the second concert, P!nk, which provided the same benefit.</p><p>Pink was epic, touring her new album. Her voice, the performance and the acrobatics were just spectacular. This is the second time we had seen her, and she didn’t disappoint. The stadium roof was closed, and despite both concerts being sold out, pink seemed so much fuller. Packed in fact, but great atmosphere.</p>"
       },
       {
         "type": "gallery",
@@ -652,7 +656,7 @@
       },
       {
         "type": "text",
-        "html": "<div><span>Later in the month, I booked a trip to Welshpool to Strawberry Yurts for a mini gimping holiday. The windy 3hr journey was quite nauseating through the windy roads, and of course, it was overcast, but was a pretty spectacular place. There was a long drive down a stoney road after you open the gate. Arriving at a parking area surrounded by a bunch of wooden huts and the 4 yurts scattered around the grounds. The owner was pleasant and showed the grounds - which included a communal kitchen, the compost toilets (one with separate areas for liquids and solids) and the newer, shower room/toilet with a combined toilet. Then there was the log storage and a very wet ground walk up to the yurt. The surroundings were beautiful - countryside as far as the eye can see. The grounds were full of grass, trees with the odd tree swing. The yurt was a wooden circular construction with green glass bottle windows and a log burning fire inside. The deco was tasteful but simple. But very comfy. The outside there was a fire pit, a BBQ and table and chairs. There were 3 other yurts, but no one was staying there, so no one around. BLISS!!! </span><br/><span>Fortunately, they emailed detailing what to bring, which included bedding, pillows and wellies. I also brought my blow up lounger. </span><br/><span>The weather was warm but overcast. </span><br/><span>The website detailed the shops and pubs in the local area. However, after heading there (Satnav directed a 15min detour - should have only taken 5 mins), it was quickly apparent that the only pub selling food wasn’t open and the small Spar corner shop literally didn’t sell anything of interest - nothing BBQ worthy at all!! What a waste! Ended up getting some veggies, eggs and beans for breakfast the next day, and devoured some gravy and chips from the local chippy. </span><br/><span>Back at the yurt, once the fire put was in full swing, it was rather toasty and I tried to cook some of the veggies - bit of a disaster - oops. </span><br/><span>Sleeping that night was a bit uncomfortable - the log burner warmed the room for a little while, but in the middle of the night I got rather chilly (and had a take a wee outside the yurt - there was no way I was walking all the way to the toilet at the bottom of the slope). When I finally dropped off, the skylight open top of the yurt of course meant that the early sunrise (pre5am) lit up the room and subsequently woke me up nice and early, but after the log burner warmed the room back up I fell back to sleep next to the fire. Was kinda lush! </span><br/><span>The next morning was glorious - not a cloud or mist around. Chilled outside on the grounds in the sun for a while and cooked breakfast in the communal kitchen - much easier that trying to relight the bbq! </span><br/><span>The journey home was rather annoying - being stuck in a queue due to a transport vehicle transporting a mobile clinic which took up the only 2 lanes. Both sides were jammed and added a good 30mins to the journey. But all in all, what a fabulous experience and would happily go there again. </span></div>"
+        "html": "<h2>Strawberry Yurts, Welshpool</h2><p>Later in the month, I booked a trip to Welshpool to Strawberry Yurts for a mini glamping holiday. The windy 3hr journey was quite nauseating through the windy roads, and of course, it was overcast, but was a pretty spectacular place. There was a long drive down a stoney road after you open the gate. Arriving at a parking area surrounded by a bunch of wooden huts and the 4 yurts scattered around the grounds. The owner was pleasant and showed the grounds - which included a communal kitchen, the compost toilets (one with separate areas for liquids and solids) and the newer, shower room/toilet with a combined toilet. Then there was the log storage and a very wet ground walk up to the yurt. The surroundings were beautiful - countryside as far as the eye can see. The grounds were full of grass, trees with the odd tree swing. The yurt was a wooden circular construction with green glass bottle windows and a log burning fire inside. The deco was tasteful but simple. But very comfy. The outside there was a fire pit, a BBQ and table and chairs. There were 3 other yurts, but no one was staying there, so no one around. BLISS!!!</p><p>Fortunately, they emailed detailing what to bring, which included bedding, pillows and wellies. I also brought my blow up lounger.</p><p>The weather was warm but overcast.</p><p>The website detailed the shops and pubs in the local area. However, after heading there (Satnav directed a 15min detour - should have only taken 5 mins), it was quickly apparent that the only pub selling food wasn’t open and the small Spar corner shop literally didn’t sell anything of interest - nothing BBQ worthy at all!! What a waste! Ended up getting some veggies, eggs and beans for breakfast the next day, and devoured some gravy and chips from the local chippy.</p><p>Back at the yurt, once the fire pit was in full swing, it was rather toasty and I tried to cook some of the veggies - bit of a disaster - oops.</p><p>Sleeping that night was a bit uncomfortable - the log burner warmed the room for a little while, but in the middle of the night I got rather chilly (and had to take a wee outside the yurt - there was no way I was walking all the way to the toilet at the bottom of the slope). When I finally dropped off, the skylight open top of the yurt of course meant that the early sunrise (pre5am) lit up the room and subsequently woke me up nice and early, but after the log burner warmed the room back up I fell back to sleep next to the fire. Was kinda lush!</p><p>The next morning was glorious - not a cloud or mist around. Chilled outside on the grounds in the sun for a while and cooked breakfast in the communal kitchen - much easier than trying to relight the bbq!</p><p>The journey home was rather annoying - being stuck in a queue due to a transport vehicle transporting a mobile clinic which took up the only 2 lanes. Both sides were jammed and added a good 30mins to the journey. But all in all, what a fabulous experience and would happily go there again.</p>"
       },
       {
         "type": "gallery",
@@ -671,8 +675,8 @@
     "kind": "life",
     "dateISO": "2019-07-04",
     "year": "2019",
-    "text": "My whole june was taken up by my rehabilitation following my bilateral ACL reconstruction (separate blog above). However, I have managed to fit in some fun things. 2 concerts and a glamping trip. Both concerts were in the Principality stadium in Cardiff. The first was Spire Girls. This was 3 days after my surgery, so I couldn’t walk very well, and had my crutches. It actually worked out pretty well as we were given accessibility access to the station, which meant we were able to catch the first train home :) I used my crutches for the second concert, P!nk, which provided the same benefit. Spire girls were actually very good. We were sat to the left hand side right by the press area. I was perched on the tables with my legs draped over. Due to sound issues at the previous concert in Dublin, they kept the roof open, which of course meant it was guaranteed to rain. The standing area was sopping, such a pity. But the concert was actually very good and they put on a decent show. Pink was epic, touring her new album. Her voice, the performance and the acrobatics were just spectacular. This is the second time we had seen her, and she didn’t disappoint. The stadium roof was closed, and despite both concerts being sold out, pink seemed so much fuller. Packed in fact, but great atmosphere. Spice Girls P!nk Later in the month, I booked a trip to Welshpool to Strawberry Yurts for a mini gimping holiday. The windy 3hr journey was quite nauseating through the windy roads, and of course, it was overcast, but was a pretty spectacular place. There was a long drive down a stoney road after you open the gate. Arriving at a parking area surrounded by a bunch of wooden huts and the 4 yurts scattered around the grounds. The owner was pleasant and showed the grounds - which included a communal kitchen, the compost toilets (one with separate areas for liquids and solids) and the newer, shower room/toilet with a combined toilet. Then there was the log storage and a very wet ground walk up to the yurt. The surroundings were beautiful - countryside as far as the eye can see. The grounds were full of grass, trees with the odd tree swing. The yurt was a wooden circular construction with green glass bottle windows and a log burning fire inside. The deco was tasteful but simple. But very comfy. The outside there was a fire pit, a BBQ and table and chairs. There were 3 other yurts, but no one was staying there, so no one around. BLISS!!! Fortunately, they emailed detailing what to bring, which included bedding, pillows and wellies. I also brought my blow up lounger. The weather was warm but overcast. The website detailed the shops and pubs in the local area. However, after heading there (Satnav directed a 15min detour - should have only taken 5 mins), it was quickly apparent that the only pub selling food wasn’t open and the small Spar corner shop literally didn’t sell anything of interest - nothing BBQ worthy at all!! What a waste! Ended up getting some veggies, eggs and beans for breakfast the next day, and devoured some gravy and chips from the local chippy. Back at the yurt, once the fire put was in full swing, it was rather toasty and I tried to cook some of the veggies - bit of a disaster - oops. Sleeping that night was a bit uncomfortable - the log burner warmed the room for a little while, but in the middle of the night I got rather chilly (and had a take a wee outside the yurt - there was no way I was walking all the way to the toilet at the bottom of the slope). When I finally dropped off, the skylight open top of the yurt of course meant that the early sunrise (pre5am) lit up the room and subsequently woke me up nice and early, but after the log burner warmed the room back up I fell back to sleep next to the fire. Was kinda lush! The next morning was glorious - not a cloud or mist around. Chilled outside on the grounds in the sun for a while and cooked breakfast in the communal kitchen - much easier that trying to relight the bbq! The journey home was rather annoying - being stuck in a queue due to a transport vehicle transporting a mobile clinic which took up the only 2 lanes. Both sides were jammed and added a good 30mins to the journey. But all in all, what a fabulous experience and would happily go there again.",
-    "excerpt": "My whole june was taken up by my rehabilitation following my bilateral ACL reconstruction (separate blog above). However, I have managed to fit in some fun things. 2 concerts and a glamping trip. Both concerts were in th",
+    "text": "My whole June was taken up by my rehabilitation following my bilateral ACL reconstruction (separate blog above). However, I have managed to fit in some fun things. 2 concerts and a glamping trip. Spice Girls Both concerts were in the Principality stadium in Cardiff. The first was Spice Girls. This was 3 days after my surgery, so I couldn’t walk very well, and had my crutches. It actually worked out pretty well as we were given accessibility access to the station, which meant we were able to catch the first train home :) Spice Girls were actually very good. We were sat to the left hand side right by the press area. I was perched on the tables with my legs draped over. Due to sound issues at the previous concert in Dublin, they kept the roof open, which of course meant it was guaranteed to rain. The standing area was sopping, such a pity. But the concert was actually very good and they put on a decent show. P!nk I used my crutches for the second concert, P!nk, which provided the same benefit. Pink was epic, touring her new album. Her voice, the performance and the acrobatics were just spectacular. This is the second time we had seen her, and she didn’t disappoint. The stadium roof was closed, and despite both concerts being sold out, pink seemed so much fuller. Packed in fact, but great atmosphere. Strawberry Yurts, Welshpool Later in the month, I booked a trip to Welshpool to Strawberry Yurts for a mini glamping holiday. The windy 3hr journey was quite nauseating through the windy roads, and of course, it was overcast, but was a pretty spectacular place. There was a long drive down a stoney road after you open the gate. Arriving at a parking area surrounded by a bunch of wooden huts and the 4 yurts scattered around the grounds. The owner was pleasant and showed the grounds - which included a communal kitchen, the compost toilets (one with separate areas for liquids and solids) and the newer, shower room/toilet with a combined toilet. Then there was the log storage and a very wet ground walk up to the yurt. The surroundings were beautiful - countryside as far as the eye can see. The grounds were full of grass, trees with the odd tree swing. The yurt was a wooden circular construction with green glass bottle windows and a log burning fire inside. The deco was tasteful but simple. But very comfy. The outside there was a fire pit, a BBQ and table and chairs. There were 3 other yurts, but no one was staying there, so no one around. BLISS!!! Fortunately, they emailed detailing what to bring, which included bedding, pillows and wellies. I also brought my blow up lounger. The weather was warm but overcast. The website detailed the shops and pubs in the local area. However, after heading there (Satnav directed a 15min detour - should have only taken 5 mins), it was quickly apparent that the only pub selling food wasn’t open and the small Spar corner shop literally didn’t sell anything of interest - nothing BBQ worthy at all!! What a waste! Ended up getting some veggies, eggs and beans for breakfast the next day, and devoured some gravy and chips from the local chippy. Back at the yurt, once the fire pit was in full swing, it was rather toasty and I tried to cook some of the veggies - bit of a disaster - oops. Sleeping that night was a bit uncomfortable - the log burner warmed the room for a little while, but in the middle of the night I got rather chilly (and had to take a wee outside the yurt - there was no way I was walking all the way to the toilet at the bottom of the slope). When I finally dropped off, the skylight open top of the yurt of course meant that the early sunrise (pre5am) lit up the room and subsequently woke me up nice and early, but after the log burner warmed the room back up I fell back to sleep next to the fire. Was kinda lush! The next morning was glorious - not a cloud or mist around. Chilled outside on the grounds in the sun for a while and cooked breakfast in the communal kitchen - much easier than trying to relight the bbq! The journey home was rather annoying - being stuck in a queue due to a transport vehicle transporting a mobile clinic which took up the only 2 lanes. Both sides were jammed and added a good 30mins to the journey. But all in all, what a fabulous experience and would happily go there again.",
+    "excerpt": "My whole June was taken up by my rehabilitation following my bilateral ACL reconstruction (separate blog above). However, I have managed to fit in some fun things. 2 concerts and a glamping trip. Spice Girls Both concert",
     "photoCount": 10,
     "cover": "/__l5e/assets-v1/c6b2bdfd-cc12-4054-b81e-aa410d1b1488/3b80c3c3001da9cf.png",
     "coverAlt": "Concerts and Glamping — original travel photograph"
@@ -1366,7 +1370,7 @@
   },
   {
     "id": "blog-post-603299407301907406",
-    "title": "Why do I do these things....",
+    "title": "UK Active Ventures",
     "path": "/blog/why-do-i-do-these-things",
     "date": "12/4/2018",
     "category": "travel",
@@ -2052,6 +2056,43 @@
     ]
   },
   {
+    "id": "blog-post-640868759108757064",
+    "title": "Porto, Portugal",
+    "path": "/blog/porto-portugal",
+    "date": "12/5/2017",
+    "category": "travel",
+    "blocks": [
+      {
+        "type": "text",
+        "html": "<p>Rebecca's boyfriend, Matthew and Jon's birthdays were both on the same day. The flights to Porto were circa £30 return, so we decided to take a little weekend break to Portugal - another country ticked off the map. </p><p>Lovely 5am alarm and a largely uneventful journey to Bristol airport. 2 hour flight and we landed in Porto - It was a lovely 17degs. </p><p>Security was fast and we caught a taxi into the city, which cost us 40EUR :S </p><p>First impressions were that the city itself seemed rather rundown. especially along the river, where you'd expect there to be a decent investment. There were derelict buildings and some were falling down. <br/>The hotel we stayed in was decent - the room was fine, however there were no facilities to make coffee, and breakfast wasn't included so it did make it slightly difficult to get my morning coffee fix.  The bed was comfortable, but the window was a very small circular window basically touching the floor which did make it harder to get light and fresh air into the room. the location of the hotel however was very good, and the staff were very friendly. <br/>I had booked Rebecca's room, so I had to be there for her to check in - the ground floor had a damp murkiness about it, however they tell me the room was large and very pleasant, along with coffee making options </p><p>On the first night, we Uber'd to Boavista's football stadium and watched a live game. The game itself was terrible, but the home side won. The pitch was nice and well maintained. Afterward we head out into the centre for some food (I had soup) and some cocktails, and also tried their local port. Their local beer was very nice, and I tried <span>Francesinha, basically a sandwich covered in cheeses and a tomato based sauce. </span><br/><span><br/></span><br/><span>The second day we went for breakfast then took a tour along the river - it lasted about 50 minutes, with no audio, but it was nice to see the city from that angle. It actually added to the derelict ambiance for the city. We walked around a bit and saw some of the old architecture which was nice. We went for food that night then some delicious dairy free ice cream. </span><br/><span><br/></span><br/><span>Our last day, we tried some French toast for breakfast, then took an uber to the Sea life - their local charitable aquarium. I quite enjoyed this and looking at some of the fish and sharks there. It didn't seem as packed as others that i had been to which I liked. </span><br/><span><br/></span><br/><span>I had vegetarian lasagne which I enjoyed and a few locals beers :). We also tried a Portuguese mixed with Japanese. A local place. The food here was different. Most of it was tasty. But fairly small. I enjoyed it there though. </span><br/><span><br/></span><br/><span>The day we left, we went to the local bakery for breakfast - I had a local dish with gorgeous custard. We then caught an uber to the airport, only costing £16 - a difference from the way from the airport. The flight, again was uneventful and we flew through security on the way home, arriving home in record time and missing the Newport traffic! </span></p>"
+      },
+      {
+        "type": "gallery",
+        "images": [
+          "/__l5e/assets-v1/1c8f04db-fb24-4d86-b12c-b57986ba1ac4/0e76d6d1e50751cb.jpg"
+        ]
+      },
+      {
+        "type": "gallery",
+        "images": [
+          "/__l5e/assets-v1/007d3ba8-5bac-488a-8816-a104a538b059/6e0f7344527b4bff.jpg"
+        ]
+      }
+    ],
+    "slug": "porto-portugal",
+    "country": "Portugal",
+    "region": "Europe",
+    "places": "Porto",
+    "kind": "travel",
+    "dateISO": "2017-12-05",
+    "year": "2017",
+    "text": "Rebecca's boyfriend, Matthew and Jon's birthdays were both on the same day. The flights to Porto were circa £30 return, so we decided to take a little weekend break to Portugal - another country ticked off the map. Lovely 5am alarm and a largely uneventful journey to Bristol airport. 2 hour flight and we landed in Porto - It was a lovely 17degs. Security was fast and we caught a taxi into the city, which cost us 40EUR :S First impressions were that the city itself seemed rather rundown. especially along the river, where you'd expect there to be a decent investment. There were derelict buildings and some were falling down. The hotel we stayed in was decent - the room was fine, however there were no facilities to make coffee, and breakfast wasn't included so it did make it slightly difficult to get my morning coffee fix.  The bed was comfortable, but the window was a very small circular window basically touching the floor which did make it harder to get light and fresh air into the room. the location of the hotel however was very good, and the staff were very friendly. I had booked Rebecca's room, so I had to be there for her to check in - the ground floor had a damp murkiness about it, however they tell me the room was large and very pleasant, along with coffee making options On the first night, we Uber'd to Boavista's football stadium and watched a live game. The game itself was terrible, but the home side won. The pitch was nice and well maintained. Afterward we head out into the centre for some food (I had soup) and some cocktails, and also tried their local port. Their local beer was very nice, and I tried Francesinha, basically a sandwich covered in cheeses and a tomato based sauce. The second day we went for breakfast then took a tour along the river - it lasted about 50 minutes, with no audio, but it was nice to see the city from that angle. It actually added to the derelict ambiance for the city. We walked around a bit and saw some of the old architecture which was nice. We went for food that night then some delicious dairy free ice cream. Our last day, we tried some French toast for breakfast, then took an uber to the Sea life - their local charitable aquarium. I quite enjoyed this and looking at some of the fish and sharks there. It didn't seem as packed as others that i had been to which I liked. I had vegetarian lasagne which I enjoyed and a few locals beers :). We also tried a Portuguese mixed with Japanese. A local place. The food here was different. Most of it was tasty. But fairly small. I enjoyed it there though. The day we left, we went to the local bakery for breakfast - I had a local dish with gorgeous custard. We then caught an uber to the airport, only costing £16 - a difference from the way from the airport. The flight, again was uneventful and we flew through security on the way home, arriving home in record time and missing the Newport traffic!",
+    "excerpt": "Rebecca's boyfriend, Matthew and Jon's birthdays were both on the same day. The flights to Porto were circa £30 return, so we decided to take a little weekend break to Portugal - another country ticked off the map. Lovel",
+    "photoCount": 2,
+    "cover": "/__l5e/assets-v1/1c8f04db-fb24-4d86-b12c-b57986ba1ac4/0e76d6d1e50751cb.jpg",
+    "coverAlt": "Porto, Portugal — original travel photograph"
+  },
+  {
     "id": "blog-post-516764851591610155",
     "title": "Scotiabank Saddledome, Calgary",
     "path": "/blog/canada-part-6-calgary-flames",
@@ -2373,6 +2414,441 @@
     "coverAlt": "Canada Part 1 — original travel photograph",
     "series": "canada-2017",
     "seriesOrder": 1
+  },
+  {
+    "id": "blog-post-135437025883710544",
+    "title": "Dublin, Ireland",
+    "path": "/blog/dublin-karas-30th-birthday",
+    "date": "9/4/2017",
+    "category": "travel",
+    "blocks": [
+      {
+        "type": "text",
+        "html": "<p>Kara and I had booked to go to Dublin for Kara's 30th birthday. We flew from Bristol - drank a few in the airport lounge and chilled there for a little while. </p><p>Arrived at Dublin airport after an uneventful flight then caught the bus to the city centre. Our hotel was right in the centre of the city, above a small, unusual pub. The hotel was called the Clifton Court hotel. The deco was very dated, but for dublin, the hotel was reasonably priced, great location and had everything needed. It was a decent hotel overall. </p><p>The thursday night we headed into Temple Bar, into a very irish pub. Here was a live Irish band who played traditional irish music. We stayed there until it closed, about 2.30am I think. Met some foreign people who we chatted to part of the night, and then headed to McD's for some grub (classic) </p><p>The Friday afternoon we took a tour of the Guinness factory. Walked along the river. The tour was interesting, and at the end we were able to chill in the lounge and taste some of the locally brewed beer. </p><p>We then headed back to the hotel for a nap. After that we headed to the hotel pub for a quick bevvy, we walked to another pub that had some great live music. We stayed there until they kicked us out at close. Around 12.30. Was very relaxing. and a perfect end to our stay. </p><p>The flight home was uneventful and quick. All in all, it was a very fun trip. </p><p>​<br/></p>"
+      },
+      {
+        "type": "gallery",
+        "images": [
+          "/__l5e/assets-v1/3f3b5770-94b2-4c1c-9bb2-39b6ed14e0a1/1b8801559f30d960.jpg"
+        ]
+      }
+    ],
+    "slug": "dublin-karas-30th-birthday",
+    "country": "Ireland",
+    "region": "Europe",
+    "places": "Dublin, Temple Bar, Guinness Storehouse",
+    "kind": "travel",
+    "dateISO": "2017-09-04",
+    "year": "2017",
+    "text": "Kara and I had booked to go to Dublin for Kara's 30th birthday. We flew from Bristol - drank a few in the airport lounge and chilled there for a little while. Arrived at Dublin airport after an uneventful flight then caught the bus to the city centre. Our hotel was right in the centre of the city, above a small, unusual pub. The hotel was called the Clifton Court hotel. The deco was very dated, but for dublin, the hotel was reasonably priced, great location and had everything needed. It was a decent hotel overall. The thursday night we headed into Temple Bar, into a very irish pub. Here was a live Irish band who played traditional irish music. We stayed there until it closed, about 2.30am I think. Met some foreign people who we chatted to part of the night, and then headed to McD's for some grub (classic) The Friday afternoon we took a tour of the Guinness factory. Walked along the river. The tour was interesting, and at the end we were able to chill in the lounge and taste some of the locally brewed beer. We then headed back to the hotel for a nap. After that we headed to the hotel pub for a quick bevvy, we walked to another pub that had some great live music. We stayed there until they kicked us out at close. Around 12.30. Was very relaxing. and a perfect end to our stay. The flight home was uneventful and quick. All in all, it was a very fun trip. ​",
+    "excerpt": "Kara and I had booked to go to Dublin for Kara's 30th birthday. We flew from Bristol - drank a few in the airport lounge and chilled there for a little while. Arrived at Dublin airport after an uneventful flight then cau",
+    "photoCount": 1,
+    "cover": "/__l5e/assets-v1/3f3b5770-94b2-4c1c-9bb2-39b6ed14e0a1/1b8801559f30d960.jpg",
+    "coverAlt": "Dublin, Ireland — original travel photograph"
+  },
+  {
+    "id": "blog-post-474826781673103668",
+    "title": "Zadar, Croatia",
+    "path": "/blog/zadar-croatia",
+    "date": "7/22/2017",
+    "category": "travel",
+    "blocks": [
+      {
+        "type": "text",
+        "html": "<p><span>Jon and I decided to visit Zadar in Croatia. We flew from Bristol - went to the lounge. </span><br/><span></span> <span>Ryanair's system had changed so unless you pay for seats, you don't sit together. That was fine, and I sat in row 1, got to see all that was happening at the front - from the attachment of the slide to the cockpit area. That was fun!</span><br/><span></span> <span></span></p><p><span></span> <span>We arrived quite late, the taxi driver was a mate of the manager of the hotel so dropped us off and let us in. I was slightly disappointed that our hotel didn't have a balcony or view, but the grounds were lovely. Literally on the coastline. The accommodation was called Villa Hresc. Between the old and new sides of Zadar and away from any hustle and bustle of a sunny holiday destination. </span><br/><span></span> <span></span></p><p><span></span> <span>The next morning we had a rather simple breakfast - standard European breakfast, along with an omelette.. We then relaxed by the pool (towels were on all loungers so we had assumed they were taken - turns out the hotel puts towels there for guests) but it did mean we were in the sun all day. Jon burnt his legs - oops. No one else was there, so we had the pool area to ourselves the whole day.  We walked to the corner shop </span><br/><span></span> <span></span></p><p><span></span> <span>Later that day we walked to the old town area. It was a 30min walk. It was hot - about 30*C. The old town had some stunning areas - it was on what felt like an island, but it was more an outstretch of the mainland into the water. The buildings were tall and old. The sea organ was rather interesting - music echoed from the movement of water. </span><br/><span></span> <span>We then went for food (I had vegetable paella - rather oily for my liking) - we sat outside. The atmosphere was very relaxed. WE then had a few beers while watching Croatia's World Cup qualifier. </span><br/><span></span> <span></span></p><p><span></span> <span>The next morning was largely the same - breakfast and sun bathing. We decided to take a walk to the new side later that afternoon. Walked past a small beach, then into what felt like a more commercialised area which i think was more linked to a few nearby hotels. We had a number of beers and a delicious pizza while overlooking the beach. It was very warm into the evening. </span><br/><span></span> <span></span></p><p><span></span> <span>The last day we relaxed in the shade by the pool in the morning, then took a walk along the coastline, in the same direction as the day before and stopped off at a rather quiet restaurant for lunch. Again I had pizza. Then took the taxi back to the airport. The airport was very very quiet. Nothing around - a small shop before security, then a coffee shop after security. That was a rather boring wait for the plane. Journey home was uneventful. </span><br/><span></span> <span></span></p><p><span></span> <span>All in all, Croatia was a gorgeous location. It felt away from busy living, so perfect for a relaxing holiday away from busy life. It was a perfect location and the grounds were fantastic. I'd happily go back! </span><br/><span></span></p>"
+      },
+      {
+        "type": "gallery",
+        "images": [
+          "/__l5e/assets-v1/728865e0-d9c5-4c3b-a0de-4f25454dae78/9c197b2a6efd530a.png"
+        ]
+      }
+    ],
+    "slug": "zadar-croatia",
+    "country": "Croatia",
+    "region": "Europe",
+    "places": "Zadar, Sea Organ",
+    "kind": "travel",
+    "dateISO": "2017-07-22",
+    "year": "2017",
+    "text": "Jon and I decided to visit Zadar in Croatia. We flew from Bristol - went to the lounge. Ryanair's system had changed so unless you pay for seats, you don't sit together. That was fine, and I sat in row 1, got to see all that was happening at the front - from the attachment of the slide to the cockpit area. That was fun! We arrived quite late, the taxi driver was a mate of the manager of the hotel so dropped us off and let us in. I was slightly disappointed that our hotel didn't have a balcony or view, but the grounds were lovely. Literally on the coastline. The accommodation was called Villa Hresc. Between the old and new sides of Zadar and away from any hustle and bustle of a sunny holiday destination. The next morning we had a rather simple breakfast - standard European breakfast, along with an omelette.. We then relaxed by the pool (towels were on all loungers so we had assumed they were taken - turns out the hotel puts towels there for guests) but it did mean we were in the sun all day. Jon burnt his legs - oops. No one else was there, so we had the pool area to ourselves the whole day.  We walked to the corner shop Later that day we walked to the old town area. It was a 30min walk. It was hot - about 30*C. The old town had some stunning areas - it was on what felt like an island, but it was more an outstretch of the mainland into the water. The buildings were tall and old. The sea organ was rather interesting - music echoed from the movement of water. We then went for food (I had vegetable paella - rather oily for my liking) - we sat outside. The atmosphere was very relaxed. WE then had a few beers while watching Croatia's World Cup qualifier. The next morning was largely the same - breakfast and sun bathing. We decided to take a walk to the new side later that afternoon. Walked past a small beach, then into what felt like a more commercialised area which i think was more linked to a few nearby hotels. We had a number of beers and a delicious pizza while overlooking the beach. It was very warm into the evening. The last day we relaxed in the shade by the pool in the morning, then took a walk along the coastline, in the same direction as the day before and stopped off at a rather quiet restaurant for lunch. Again I had pizza. Then took the taxi back to the airport. The airport was very very quiet. Nothing around - a small shop before security, then a coffee shop after security. That was a rather boring wait for the plane. Journey home was uneventful. All in all, Croatia was a gorgeous location. It felt away from busy living, so perfect for a relaxing holiday away from busy life. It was a perfect location and the grounds were fantastic. I'd happily go back!",
+    "excerpt": "Jon and I decided to visit Zadar in Croatia. We flew from Bristol - went to the lounge. Ryanair's system had changed so unless you pay for seats, you don't sit together. That was fine, and I sat in row 1, got to see all ",
+    "photoCount": 1,
+    "cover": "/__l5e/assets-v1/728865e0-d9c5-4c3b-a0de-4f25454dae78/9c197b2a6efd530a.png",
+    "coverAlt": "Zadar, Croatia — original travel photograph"
+  },
+  {
+    "id": "blog-post-319157954506722508",
+    "title": "Barcelona, Spain",
+    "path": "/blog/barcelona",
+    "date": "5/26/2017",
+    "category": "travel",
+    "blocks": [
+      {
+        "type": "text",
+        "html": "<p><span>I had the opportunity to go to Barcelona for a weeks training course. I flew straight from Edinburgh to the airport. The hotel was slightly right of the city - about a 30min walk from the centre. The hotel was nice enough although the pool area was closed for renovation. The room was unusual - the bathroom had glass windows so anyone in the room would be able to see someone showering. Not that it was a huge issue. </span><br/><span><br/>The training course was a week long, and a short walk from the hotel. </span><br/><span><br/>The evenings were saved for exploring - so in the evenings, I walked to the coast and had food at the harbour (veggie paella and peppers)</span><br/><span><br/>I also took the public transport into the city centre - La Rambla, viewed the cathedral, the basilica, the Gothic quarter, the Sagrada Familia, and pretty much all other landmarks. Walked a lot. </span><br/><span><br/>Jon flew out on the Thursday to join me for two nights, so we had some food on the harbour and on the last day, we took a trek up to the Mirador on the last day which gave a great prospect of the city </span><br/><span><br/>The weather was nice, although I didn't get the opportunity to see much of the hot sun, as I was working a majority of time. But all in all, Barcelona was a gorgeous city in the centre, the outskirts, not so much, however, I'm very happy i got to spend the week there. </span></p>"
+      },
+      {
+        "type": "gallery",
+        "images": [
+          "/__l5e/assets-v1/f5e25f3c-de32-4d72-8ef8-475e6a4e84df/c2feba2eac232397.jpg",
+          "/__l5e/assets-v1/8a875adb-0dfc-4694-a533-5185b2a48821/50b8732056e1f8e8.jpg",
+          "/__l5e/assets-v1/aef8adfb-8173-4f10-a252-420f6fc67c9d/eff531d89b21cbd5.jpg",
+          "/__l5e/assets-v1/4e303c6a-1bb9-46c5-bf09-24c503918a25/e2a0387586f2d68f.jpg",
+          "/__l5e/assets-v1/678364bd-048a-4b0f-b931-56d3ab81ab40/b722ab9ffcd8e882.jpg",
+          "/__l5e/assets-v1/3c17e59b-7a26-41b1-b9c8-0fc27b812b2d/e65f58dfe48bf5fb.jpg",
+          "/__l5e/assets-v1/b877bd1f-ef04-46cb-b773-b7289b38847e/ea8c797d4f8d03e1.jpg",
+          "/__l5e/assets-v1/f9624caf-9d76-4d8c-a429-4e9c4260367b/f55a37ae05ce0d3c.jpg",
+          "/__l5e/assets-v1/28eb8c8a-19a8-4a8b-b154-e27cf133f0bd/35c0edc142daa24c.jpg",
+          "/__l5e/assets-v1/0f5ed42d-548e-4657-8d9f-7f0a6fbc586f/d8028fef12267fcd.jpg",
+          "/__l5e/assets-v1/c69bbff6-4597-46aa-8c0a-ebc65f50eae2/98e1e26d91480723.jpg",
+          "/__l5e/assets-v1/1129f02f-aac7-4068-b385-62797bbd2387/6d7e0ea5d4e1b0ab.jpg",
+          "/__l5e/assets-v1/ee5481e4-4de2-4e55-8c78-74ad7b3c64dd/d1b170efc7252835.jpg"
+        ]
+      }
+    ],
+    "slug": "barcelona",
+    "country": "Spain",
+    "region": "Europe",
+    "places": "Barcelona, La Rambla, Sagrada Familia, Gothic Quarter",
+    "kind": "travel",
+    "dateISO": "2017-05-26",
+    "year": "2017",
+    "text": "I had the opportunity to go to Barcelona for a weeks training course. I flew straight from Edinburgh to the airport. The hotel was slightly right of the city - about a 30min walk from the centre. The hotel was nice enough although the pool area was closed for renovation. The room was unusual - the bathroom had glass windows so anyone in the room would be able to see someone showering. Not that it was a huge issue. The training course was a week long, and a short walk from the hotel. The evenings were saved for exploring - so in the evenings, I walked to the coast and had food at the harbour (veggie paella and peppers) I also took the public transport into the city centre - La Rambla, viewed the cathedral, the basilica, the Gothic quarter, the Sagrada Familia, and pretty much all other landmarks. Walked a lot. Jon flew out on the Thursday to join me for two nights, so we had some food on the harbour and on the last day, we took a trek up to the Mirador on the last day which gave a great prospect of the city The weather was nice, although I didn't get the opportunity to see much of the hot sun, as I was working a majority of time. But all in all, Barcelona was a gorgeous city in the centre, the outskirts, not so much, however, I'm very happy i got to spend the week there.",
+    "excerpt": "I had the opportunity to go to Barcelona for a weeks training course. I flew straight from Edinburgh to the airport. The hotel was slightly right of the city - about a 30min walk from the centre. The hotel was nice enoug",
+    "photoCount": 13,
+    "cover": "/__l5e/assets-v1/f5e25f3c-de32-4d72-8ef8-475e6a4e84df/c2feba2eac232397.jpg",
+    "coverAlt": "Barcelona, Spain — original travel photograph"
+  },
+  {
+    "id": "blog-post-673896216415457790",
+    "title": "Peebles, Scotland",
+    "path": "/blog/peebles",
+    "date": "5/26/2017",
+    "category": "travel",
+    "blocks": [
+      {
+        "type": "text",
+        "html": "<p><span>Jon and I were invited to Rachel and Jamie's wedding in Peebles in Scotland. We flew from Bristol at 12 on the Friday. The flight was delayed so unfortunately we arrived into Scotland quite late. We flew into Glasgow, rented a car and drove to the lovely small village of Peebles, on the Scottish Borders. </span><br/><span>The day was gorgeous sunshine. The drive, albeit busy due to Friday traffic was pleasant and the country side was idyllic. </span></p><p><span>We arrived in the late afternoon, to the gorgeously placed Peebles Hydro hotel. The inside was rather dated, however, the gardens and the setting made up for it. </span></p><p><span>We walked into the town to a local Italian for food which was very nice.</span></p><p><span>The wedding was spectacular - the weather was gorgeous. There were a number of Scottish traditions, which i found fabulous and fascinating -the kilts, a glass of whiskey with the bag pipe player prior to speeches, a literal tying of a knot, a lot of Gaelic dancing. </span></p><p><span>The food was delicious and i drank a lot of gin! Oops!</span></p><p><span>Rachel's dress was stunning. The wedding was just amazing! </span></p><p><span>​We stopped off for some food in Paisley on the way home. I dropped Jon off at the airport while i drove to Edinburgh airport ready to catch a flight to Barcelona. </span></p>"
+      },
+      {
+        "type": "gallery",
+        "images": [
+          "/__l5e/assets-v1/634c50aa-1087-4b4e-88ec-f6d33a3d3221/e97b49112de49fdc.jpg",
+          "/__l5e/assets-v1/74d9ab23-8dec-482d-8222-7aafa5463a8e/af7cf95085e29cfa.jpg",
+          "/__l5e/assets-v1/db4fbb5c-c4be-4f2d-89a9-1f7a06aaddd2/d0b613970dd247d3.jpg",
+          "/__l5e/assets-v1/2d69db89-ccb2-462a-90e6-1fd89ad78eab/82b03397954d2948.jpg",
+          "/__l5e/assets-v1/5c84360f-1ea5-4752-8950-ae076d3fd14d/586383a2c0edd95c.jpg"
+        ]
+      }
+    ],
+    "slug": "peebles",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "places": "Peebles, Scottish Borders, Peebles Hydro",
+    "kind": "travel",
+    "dateISO": "2017-05-26",
+    "year": "2017",
+    "text": "Jon and I were invited to Rachel and Jamie's wedding in Peebles in Scotland. We flew from Bristol at 12 on the Friday. The flight was delayed so unfortunately we arrived into Scotland quite late. We flew into Glasgow, rented a car and drove to the lovely small village of Peebles, on the Scottish Borders. The day was gorgeous sunshine. The drive, albeit busy due to Friday traffic was pleasant and the country side was idyllic. We arrived in the late afternoon, to the gorgeously placed Peebles Hydro hotel. The inside was rather dated, however, the gardens and the setting made up for it. We walked into the town to a local Italian for food which was very nice. The wedding was spectacular - the weather was gorgeous. There were a number of Scottish traditions, which i found fabulous and fascinating -the kilts, a glass of whiskey with the bag pipe player prior to speeches, a literal tying of a knot, a lot of Gaelic dancing. The food was delicious and i drank a lot of gin! Oops! Rachel's dress was stunning. The wedding was just amazing! ​We stopped off for some food in Paisley on the way home. I dropped Jon off at the airport while i drove to Edinburgh airport ready to catch a flight to Barcelona.",
+    "excerpt": "Jon and I were invited to Rachel and Jamie's wedding in Peebles in Scotland. We flew from Bristol at 12 on the Friday. The flight was delayed so unfortunately we arrived into Scotland quite late. We flew into Glasgow, re",
+    "photoCount": 5,
+    "cover": "/__l5e/assets-v1/634c50aa-1087-4b4e-88ec-f6d33a3d3221/e97b49112de49fdc.jpg",
+    "coverAlt": "Peebles, Scotland — original travel photograph"
+  },
+  {
+    "id": "blog-post-290044743549591712",
+    "title": "Geneva, Switzerland",
+    "path": "/blog/geneva-for-beccas-18th",
+    "date": "4/24/2017",
+    "category": "travel",
+    "blocks": [
+      {
+        "type": "text",
+        "html": "<p>It was Rebecca's 18th birthday on the 14th April. We took her out for food on the 14th to TGI’s then we had a small party in the house - I decorated the house, food, cake and alcohol. Then headed out to swansea for some clubbing. As part of her gift, I got her a weekend away to Geneva and Phil Collins tickets. </p><p>Geneva was from Friday till Sunday. We headed to the airport and went into the airport lounge. We had a few beers and G&amp;Ts (bex had vodka) and then we caught the flight to Geneva. The flight was largely uneventful. <br/>At the airport, there was a free ticket machine which gave you free transport into the city. The public transport was simple, and the hotel was a short walk from the train station. <br/>We arrived late. We dropped off our cases. The lady at reception was very helpful and gave us advice on where to go. We then explored the city and found a quaint bar outside where we had a beer. Then grabbed some chips (it was late by then, and all restaurant were closed) </p><p>The next day we had headed down for breakfast - basic continental - croissants, coffee, bread etc. Then set off to explore the city. We walked 10miles - - around lake Geneve. They provided us with transport cards. so was able to jump on the ferry to the other side of the lake. We walked along the promenade. Went to see the fountain, which was stunning. Grabbed some lunch under it. </p><p>We walked to the botanical gardens and went into the science museum. We then tried some local raclette cheese for food that night. We went to a few little bars for some beers. The city was so stunning and the lake was breath taking. The view of the snow covered alps in the background was beautiful. Bex and I also sunburnt - the weather was extremely warm. </p><p>The last day, we ventured to the other side of the lake - the old side - went to the cathedral, went to paddleboat, but it was too windy. We then decided to go to the natural history museum which Bex enjoyed. <br/>We chilled out a few times with some coffees just to enjoy the scenery. </p><p>The flight home was rather delayed, but we made good time. first off the plane pretty much and home at midnight. <br/>All in all, it was an epic holiday and amazing to spend it with my now Adult sister who I love so much. </p><p></p>"
+      },
+      {
+        "type": "gallery",
+        "images": [
+          "/__l5e/assets-v1/390b98e6-b90a-42fc-a69d-ee03a9fba352/3b4ebc13c2a6147f.jpeg",
+          "/__l5e/assets-v1/6df5d4ee-6393-40f5-bb1a-e3e7f3637d7a/aa07e29e3ebdd408.jpeg",
+          "/__l5e/assets-v1/94c0795d-4463-4e7a-ba64-4b6e15ba4102/c4df830c93ccc8df.jpeg",
+          "/__l5e/assets-v1/c3f24a80-eb8a-4d22-9375-6b38ddf36519/2cee8ff1712ba160.jpeg",
+          "/__l5e/assets-v1/128a7434-83b1-4ccf-bbcb-e7ca65c81bf7/b0a72117af03e77e.jpeg",
+          "/__l5e/assets-v1/7f0daaae-4711-4abb-a422-bb9435b831f0/03857f77629efb15.jpeg",
+          "/__l5e/assets-v1/8253d75b-72f0-48ad-bad4-507e9fab38ea/943940ce45ee7b63.jpeg",
+          "/__l5e/assets-v1/3b33411c-d4c8-43ba-8002-60b9b660dce9/68bb5957d7fcd344.jpeg",
+          "/__l5e/assets-v1/68bcf911-014d-4eba-9619-43e0ebeddf5c/7178d4676e071808.jpeg",
+          "/__l5e/assets-v1/2c20e312-6c57-4ef4-811a-c99013d98e50/503e3c4991f4ef9b.jpeg",
+          "/__l5e/assets-v1/c41f852e-5662-494c-a24f-ed1f44c48da8/1824341ca5dee6ff.jpeg",
+          "/__l5e/assets-v1/cb4d4fc1-2f3b-4f26-a31c-11253d632c59/237ac4222668a789.jpeg",
+          "/__l5e/assets-v1/813f80b0-e391-40c2-baff-40afa6cfdb07/b6ec5137d3ced400.jpeg",
+          "/__l5e/assets-v1/f3b8c26a-18a1-40b8-8210-c63f7b0aac1c/ebcb50e8efd0c29f.jpeg",
+          "/__l5e/assets-v1/87dc7e3b-e5b8-4966-afa3-15dcc30ca71a/a7cb7ebacc434672.jpeg"
+        ]
+      }
+    ],
+    "slug": "geneva-for-beccas-18th",
+    "country": "Switzerland",
+    "region": "Europe",
+    "places": "Geneva, Lake Geneva",
+    "kind": "travel",
+    "dateISO": "2017-04-24",
+    "year": "2017",
+    "text": "It was Rebecca's 18th birthday on the 14th April. We took her out for food on the 14th to TGI’s then we had a small party in the house - I decorated the house, food, cake and alcohol. Then headed out to swansea for some clubbing. As part of her gift, I got her a weekend away to Geneva and Phil Collins tickets. Geneva was from Friday till Sunday. We headed to the airport and went into the airport lounge. We had a few beers and G&Ts (bex had vodka) and then we caught the flight to Geneva. The flight was largely uneventful. At the airport, there was a free ticket machine which gave you free transport into the city. The public transport was simple, and the hotel was a short walk from the train station. We arrived late. We dropped off our cases. The lady at reception was very helpful and gave us advice on where to go. We then explored the city and found a quaint bar outside where we had a beer. Then grabbed some chips (it was late by then, and all restaurant were closed) The next day we had headed down for breakfast - basic continental - croissants, coffee, bread etc. Then set off to explore the city. We walked 10miles - - around lake Geneve. They provided us with transport cards. so was able to jump on the ferry to the other side of the lake. We walked along the promenade. Went to see the fountain, which was stunning. Grabbed some lunch under it. We walked to the botanical gardens and went into the science museum. We then tried some local raclette cheese for food that night. We went to a few little bars for some beers. The city was so stunning and the lake was breath taking. The view of the snow covered alps in the background was beautiful. Bex and I also sunburnt - the weather was extremely warm. The last day, we ventured to the other side of the lake - the old side - went to the cathedral, went to paddleboat, but it was too windy. We then decided to go to the natural history museum which Bex enjoyed. We chilled out a few times with some coffees just to enjoy the scenery. The flight home was rather delayed, but we made good time. first off the plane pretty much and home at midnight. All in all, it was an epic holiday and amazing to spend it with my now Adult sister who I love so much.",
+    "excerpt": "It was Rebecca's 18th birthday on the 14th April. We took her out for food on the 14th to TGI’s then we had a small party in the house - I decorated the house, food, cake and alcohol. Then headed out to swansea for some ",
+    "photoCount": 15,
+    "cover": "/__l5e/assets-v1/390b98e6-b90a-42fc-a69d-ee03a9fba352/3b4ebc13c2a6147f.jpeg",
+    "coverAlt": "Geneva, Switzerland — original travel photograph"
+  },
+  {
+    "id": "blog-post-857343069349626061",
+    "title": "Leipzig & Berlin, Germany",
+    "path": "/blog/leipzig-germany",
+    "date": "3/11/2017",
+    "category": "travel",
+    "blocks": [
+      {
+        "type": "text",
+        "html": "<p>Jon and I decided to take a mini holiday to Leipzig over his birthday and to see his Family, his cousin Bina, and her son Fin.</p><p>We flew to Berlin airport. Jon rented a car (driving on the autobahn on the wrong side of the road on the wrong side of the car was interesting). We arrived just after midnight to Binas house , had a tea then bed.</p><p>That morning, 4 year old Fin, who was the most intelligent child I've met, was full of beans that morning. Welcoming Jon for his bday.</p><p>We headed into Leipzig for a great day out. The city was gorgeous... Xmas markets stalls everywhere.</p><p>It was very cold but dry. We tried gluhwein (mulled wine) other white and red. Bombadino, which we also had back home and also tried German sausage and schnitzel.</p><p>The night, Bina had a huge Raclette meal... so much food!</p><p>After our trip there, we headed to Berlin. Very similar... we went to the markets in Alexander Platz, then met up other Jon's mate for some drinks that night. We also explored Berlin. West v East was interesting and the history was apparent.</p><p>All in all it was very festive and a lovely, cold holiday.8</p>"
+      },
+      {
+        "type": "gallery",
+        "images": [
+          "/__l5e/assets-v1/34e25b58-c235-4538-82db-7beeb94e4221/f3767fb98b44c9a9.jpg",
+          "/__l5e/assets-v1/278e1532-2898-480b-a18c-e56fac1082f1/2ec987d6b0bd0fcf.jpg",
+          "/__l5e/assets-v1/92df8358-bce9-441f-96ce-831c6cc088ed/dd371438d5e4dc3f.jpg",
+          "/__l5e/assets-v1/177e8f2e-5613-4b38-ad2f-618eaeff3db7/2266276687f112d5.jpg",
+          "/__l5e/assets-v1/77fa2fbb-ebc6-45e1-b782-026528404fbc/780b4f526c610f9b.jpg",
+          "/__l5e/assets-v1/7172af2b-1c7e-4597-bdd0-57a9048068e8/f078f9f380ec5902.jpg",
+          "/__l5e/assets-v1/da03a5f5-66f5-4e66-8e8d-9bea8f7e9155/b8a4bfe375a93c01.jpg",
+          "/__l5e/assets-v1/2be1dc58-cac6-4c34-9cc3-ae451d0a8318/23836ca3f7f94e0f.jpg",
+          "/__l5e/assets-v1/d6416ea0-3d2d-442d-be09-8e9594dc8c0f/fd869bfdd8bc35a3.jpg",
+          "/__l5e/assets-v1/7b126c62-0ed0-45a0-935c-748f3da04fd1/e7b673a8cbba001d.jpg"
+        ]
+      }
+    ],
+    "slug": "leipzig-germany",
+    "country": "Germany",
+    "region": "Europe",
+    "places": "Leipzig, Berlin, Alexanderplatz",
+    "kind": "travel",
+    "dateISO": "2017-03-11",
+    "year": "2017",
+    "text": "Jon and I decided to take a mini holiday to Leipzig over his birthday and to see his Family, his cousin Bina, and her son Fin. We flew to Berlin airport. Jon rented a car (driving on the autobahn on the wrong side of the road on the wrong side of the car was interesting). We arrived just after midnight to Binas house , had a tea then bed. That morning, 4 year old Fin, who was the most intelligent child I've met, was full of beans that morning. Welcoming Jon for his bday. We headed into Leipzig for a great day out. The city was gorgeous... Xmas markets stalls everywhere. It was very cold but dry. We tried gluhwein (mulled wine) other white and red. Bombadino, which we also had back home and also tried German sausage and schnitzel. The night, Bina had a huge Raclette meal... so much food! After our trip there, we headed to Berlin. Very similar... we went to the markets in Alexander Platz, then met up other Jon's mate for some drinks that night. We also explored Berlin. West v East was interesting and the history was apparent. All in all it was very festive and a lovely, cold holiday.8",
+    "excerpt": "Jon and I decided to take a mini holiday to Leipzig over his birthday and to see his Family, his cousin Bina, and her son Fin. We flew to Berlin airport. Jon rented a car (driving on the autobahn on the wrong side of the",
+    "photoCount": 10,
+    "cover": "/__l5e/assets-v1/34e25b58-c235-4538-82db-7beeb94e4221/f3767fb98b44c9a9.jpg",
+    "coverAlt": "Leipzig & Berlin, Germany — original travel photograph"
+  },
+  {
+    "id": "blog-post-764179646752955069",
+    "title": "Kaunas, Lithuania",
+    "path": "/blog/kaunas-lithuania",
+    "date": "3/11/2017",
+    "category": "travel",
+    "blocks": [
+      {
+        "type": "text",
+        "html": "<p>Jon and I decided to take a weekend away to Kaunas in Lithuania. The flight there from Bristol was long and uncomfortable. We arrived in kaunas and got a tad confused at the airport as there was a taxi driver with our hotel name. We caught that taxi, but it was apparently for another couple staying at our hotel.. oops (we did give them a lift to the airport on the last day tho)</p><p>The cost of food and drink in kaunas was very cheap. The hotel was okay... 4 star advertised but seemed very dated like a lot of the city. We tried local beer as well as local food... Lots of potato based foods. I had soup in a roll, potato bake, deep fried cheese bread as well as vegetable lasagna. (I am now a vegetarian)</p><p>We visited the zoology museum, which was fascinating and had animals of all types.</p><p>We also visited the castle and fortress which was also a concentration camp. It was very informative but emotional. You could feel the culture and intensity there.</p><p>The weather was cold but not freezing. It rained continuously for the last day.</p><p>The holiday overall was enjoyable and another city ticked off!</p>"
+      },
+      {
+        "type": "gallery",
+        "images": [
+          "/__l5e/assets-v1/7db87929-5c71-4dea-bba3-93ba87d5f1cc/9e7991d16f2f43c5.jpg",
+          "/__l5e/assets-v1/50e4c083-1d08-4c65-a52a-ca80d6d387a0/3bcb8a51e5dc7740.jpg",
+          "/__l5e/assets-v1/01422501-2b41-4522-bca5-853e42515e60/b61d6956b401aee9.jpg",
+          "/__l5e/assets-v1/4b586413-d635-469b-bed8-f800c91e9521/8367340747be106c.jpg",
+          "/__l5e/assets-v1/d697e18c-62a8-469e-8c8f-b71719630e8a/c3a2fcc5d4420076.jpg",
+          "/__l5e/assets-v1/b3449c32-4ab9-4c71-8eee-87c23793fcdc/cb6c79f21bca4a59.jpg",
+          "/__l5e/assets-v1/1aca5967-6bf8-4d3c-bd8e-c41865fbafe2/f6e52bfe18bfd6b5.jpg",
+          "/__l5e/assets-v1/e1f24466-bc4d-4ccd-9578-92e3008e91df/f40ee787a120b412.jpg",
+          "/__l5e/assets-v1/43b1ed3d-75fb-4e8a-ad83-71c14a306956/fb81b4179756fb06.jpg",
+          "/__l5e/assets-v1/33523ad5-d7f5-4043-9ea8-b6183703b131/304360379d51dd97.jpg",
+          "/__l5e/assets-v1/7ae2f4dd-be78-491f-b533-fea4e5aa8409/bcd22382b58d0e72.jpg",
+          "/__l5e/assets-v1/024b5142-7b5b-4d4c-ad9d-7875ff9da2f3/dd6d00a757f889e3.jpg",
+          "/__l5e/assets-v1/90c045ff-7b28-4359-b00a-403af14fc6f8/438f4a7ca7fbee1b.jpg",
+          "/__l5e/assets-v1/d8d430d5-a345-4885-b3c9-460ff1ca11f8/f3382777c941b19f.jpg",
+          "/__l5e/assets-v1/1ed36ad1-d96d-4cf8-bc72-3508dcc22857/3bceedc6df444fb9.jpg",
+          "/__l5e/assets-v1/db3d0474-c695-4943-83e4-d9cc17f38f57/8f3fa9a564ec6547.jpg"
+        ]
+      }
+    ],
+    "slug": "kaunas-lithuania",
+    "country": "Lithuania",
+    "region": "Europe",
+    "places": "Kaunas",
+    "kind": "travel",
+    "dateISO": "2017-03-11",
+    "year": "2017",
+    "text": "Jon and I decided to take a weekend away to Kaunas in Lithuania. The flight there from Bristol was long and uncomfortable. We arrived in kaunas and got a tad confused at the airport as there was a taxi driver with our hotel name. We caught that taxi, but it was apparently for another couple staying at our hotel.. oops (we did give them a lift to the airport on the last day tho) The cost of food and drink in kaunas was very cheap. The hotel was okay... 4 star advertised but seemed very dated like a lot of the city. We tried local beer as well as local food... Lots of potato based foods. I had soup in a roll, potato bake, deep fried cheese bread as well as vegetable lasagna. (I am now a vegetarian) We visited the zoology museum, which was fascinating and had animals of all types. We also visited the castle and fortress which was also a concentration camp. It was very informative but emotional. You could feel the culture and intensity there. The weather was cold but not freezing. It rained continuously for the last day. The holiday overall was enjoyable and another city ticked off!",
+    "excerpt": "Jon and I decided to take a weekend away to Kaunas in Lithuania. The flight there from Bristol was long and uncomfortable. We arrived in kaunas and got a tad confused at the airport as there was a taxi driver with our ho",
+    "photoCount": 16,
+    "cover": "/__l5e/assets-v1/7db87929-5c71-4dea-bba3-93ba87d5f1cc/9e7991d16f2f43c5.jpg",
+    "coverAlt": "Kaunas, Lithuania — original travel photograph"
+  },
+  {
+    "id": "blog-post-981364892487590777",
+    "title": "Copenhagen, Denmark",
+    "path": "/blog/denmark",
+    "date": "11/23/2016",
+    "category": "travel",
+    "blocks": [
+      {
+        "type": "text",
+        "html": "<p>Leg two of the Scandinavian trip: Norway and Denmark</p><p>We flew from Trondheim to Copenhagen, very little security in either airport which was surprising. </p><p>We arrived into Copenhagen quite late, so didn't really have a chance to explore however, the second day was excellent. </p><p>We went on a boat tour of the city, which gave us an opportunity to see the landmarks. We then ventured into the food markets and had some local beer and food. </p><p>In the evening we went to Tivoli Gardens - such an amazing thing; to have a themepark in the middle of the city. Europe's second oldest. The park was decorated for Halloween. The rides were excellent - high swinging ones, rollercoasters as well as G5 force Vertigo ride - so much fun! We ate there too which was delicious. Again however, food and drinks were very expensive. </p><p>All in all, such an amazing trip! Such a lovely city!</p><p>​  </p>"
+      },
+      {
+        "type": "gallery",
+        "images": [
+          "/__l5e/assets-v1/94d3d4a8-2da7-4c2d-9a41-18ede67ef337/da7581a60dd127e2.jpg",
+          "/__l5e/assets-v1/36cb6973-25c5-44ff-b79d-5a20c8a62fe7/a5df71864ff1a1d5.jpg",
+          "/__l5e/assets-v1/5dd4d256-2a2d-45f9-94d2-48d3fcda4381/714f39af0b2d9026.jpg",
+          "/__l5e/assets-v1/5d9bb45c-15e8-4aec-8683-ab3f6952d9e5/64b629abcee2eb49.jpg",
+          "/__l5e/assets-v1/9d2a9edc-b77c-4649-8dd1-0456044c58f8/165147ecd6bc4c02.jpg",
+          "/__l5e/assets-v1/1d280532-fb7b-46ba-afd5-aaa294b3d11a/ac7949b3cd8e13c5.jpg",
+          "/__l5e/assets-v1/9ece9395-5bb4-4901-9efe-75e20e07d62a/99d45d50364f9cf9.jpg",
+          "/__l5e/assets-v1/662a09bc-d738-49c0-b134-d1fa1f99abda/8e71717e083e102b.jpg"
+        ]
+      }
+    ],
+    "slug": "denmark",
+    "country": "Denmark",
+    "region": "Europe",
+    "places": "Copenhagen, Tivoli Gardens",
+    "kind": "travel",
+    "dateISO": "2016-11-23",
+    "year": "2016",
+    "text": "Leg two of the Scandinavian trip: Norway and Denmark We flew from Trondheim to Copenhagen, very little security in either airport which was surprising. We arrived into Copenhagen quite late, so didn't really have a chance to explore however, the second day was excellent. We went on a boat tour of the city, which gave us an opportunity to see the landmarks. We then ventured into the food markets and had some local beer and food. In the evening we went to Tivoli Gardens - such an amazing thing; to have a themepark in the middle of the city. Europe's second oldest. The park was decorated for Halloween. The rides were excellent - high swinging ones, rollercoasters as well as G5 force Vertigo ride - so much fun! We ate there too which was delicious. Again however, food and drinks were very expensive. All in all, such an amazing trip! Such a lovely city! ​",
+    "excerpt": "Leg two of the Scandinavian trip: Norway and Denmark We flew from Trondheim to Copenhagen, very little security in either airport which was surprising. We arrived into Copenhagen quite late, so didn't really have a chanc",
+    "photoCount": 8,
+    "cover": "/__l5e/assets-v1/94d3d4a8-2da7-4c2d-9a41-18ede67ef337/da7581a60dd127e2.jpg",
+    "coverAlt": "Copenhagen, Denmark — original travel photograph"
+  },
+  {
+    "id": "blog-post-227768752109383435",
+    "title": "Trondheim, Norway",
+    "path": "/blog/norway",
+    "date": "11/23/2016",
+    "category": "travel",
+    "blocks": [
+      {
+        "type": "text",
+        "html": "<p>Leg one of the Scandinavian holiday: Norway and Denmark</p><p>We flew to Trondheim from Gatwick (Friday PM - nightmare traffic as you'd expect) </p><p>We stayed in the centre of Trondheim. The hotel was fairly basic but nice enough. Breakfast was rather tasty and varied. Plenty of fish too!</p><p>The weather was cold but dry - circa 6degs. One of the days we did a boat tour of the town, which showed us some lovely areas of this beautiful city. We took a very steep walk to <span>Kristiansten Fortress, which gave us a gorgeous view of the city </p><p>The </span>Nidaros Cathedral has got to be one of the most spectacular buildings I have seen. Amazing! the detail was fantastic. </p><p>On our last night, we went to watch a local football match: Rosenborg was the home team, in which the home fans cheered with drums the entire game! They hadn't lost a home game in 2 years until that game against Odd. Was a very boring game however. </p><p>The cost of food there was rather steep - circa £10 for a beer. We didn't eat anywhere fancy and ended up having all you can eat pizza on the last day. </p><p>We had hoped to see the northern lights, but unfortunately, despite clear skies, there was very little solar activity. </p><p>On the way back to the airport, we stopped off at Hell, so I can now officially say I have been to Hell and back :P</p><p>All in all, such a lovely city and country. <br/></p>"
+      },
+      {
+        "type": "gallery",
+        "images": [
+          "/__l5e/assets-v1/86b3a1a3-64a1-4e1d-a2c5-def9aa620d9b/b2c33791471fbbd7.jpg",
+          "/__l5e/assets-v1/b6962ca4-44a6-4afa-8a3d-bba0a1562406/7efa1b1dbe7cb574.jpg",
+          "/__l5e/assets-v1/7efa0eb9-5f01-40fb-8d26-365e46a49e3e/6a70e730949ae6bb.jpg",
+          "/__l5e/assets-v1/9636d327-c2b1-4b9d-b8d5-3726671a07f3/ed1336d2595ddc89.jpg",
+          "/__l5e/assets-v1/1c7bdab0-541a-4ea6-98c3-f49aa40cf8f7/4b5dc9d66427c6b9.jpg",
+          "/__l5e/assets-v1/e6165ccb-e8e8-44d8-9c36-892a1db813b0/7d0c00075bac574e.jpg",
+          "/__l5e/assets-v1/aa3cc5a1-2196-4787-b5c5-f7726f901708/90a8291f9e6a896c.jpg"
+        ]
+      }
+    ],
+    "slug": "norway",
+    "country": "Norway",
+    "region": "Europe",
+    "places": "Trondheim, Kristiansten Fortress, Nidaros Cathedral, Hell",
+    "kind": "travel",
+    "dateISO": "2016-11-23",
+    "year": "2016",
+    "text": "Leg one of the Scandinavian holiday: Norway and Denmark We flew to Trondheim from Gatwick (Friday PM - nightmare traffic as you'd expect) We stayed in the centre of Trondheim. The hotel was fairly basic but nice enough. Breakfast was rather tasty and varied. Plenty of fish too! The weather was cold but dry - circa 6degs. One of the days we did a boat tour of the town, which showed us some lovely areas of this beautiful city. We took a very steep walk to Kristiansten Fortress, which gave us a gorgeous view of the city The Nidaros Cathedral has got to be one of the most spectacular buildings I have seen. Amazing! the detail was fantastic. On our last night, we went to watch a local football match: Rosenborg was the home team, in which the home fans cheered with drums the entire game! They hadn't lost a home game in 2 years until that game against Odd. Was a very boring game however. The cost of food there was rather steep - circa £10 for a beer. We didn't eat anywhere fancy and ended up having all you can eat pizza on the last day. We had hoped to see the northern lights, but unfortunately, despite clear skies, there was very little solar activity. On the way back to the airport, we stopped off at Hell, so I can now officially say I have been to Hell and back :P All in all, such a lovely city and country.",
+    "excerpt": "Leg one of the Scandinavian holiday: Norway and Denmark We flew to Trondheim from Gatwick (Friday PM - nightmare traffic as you'd expect) We stayed in the centre of Trondheim. The hotel was fairly basic but nice enough. ",
+    "photoCount": 7,
+    "cover": "/__l5e/assets-v1/86b3a1a3-64a1-4e1d-a2c5-def9aa620d9b/b2c33791471fbbd7.jpg",
+    "coverAlt": "Trondheim, Norway — original travel photograph"
+  },
+  {
+    "id": "blog-post-991991751290547240",
+    "title": "Prague, Czech Republic",
+    "path": "/blog/prague",
+    "date": "9/25/2016",
+    "category": "travel",
+    "blocks": [
+      {
+        "type": "text",
+        "html": "<p>Emma and I had booked a trip to Prague for her birthday in September. We travelled up the night before, stayed at her parents house - her family were lovely. <br/>3am alarm - drive to stansted - and we had a very swift visit to the lounge - we were very tired! </p><p>Arriving in prague, it was spectacular - we arrived fairly early, so we had a nap on our stunning hotel, then we ventured around the city in the afternoon. I've never been so awestruck with architecture - the city was amazing! </p><p>Throughout our time in prague, we went to the orchestra to listen to The Four Seasons, in Municipal House which was in the gorgeous </p><p>We took an afternoon peddle on a peddelo on the river, which was very relaxing and hot (30degs most of the holiday)</p><p>We had some drinking time, where we went to a bar called Coyote, where we danced until early hours - that was fun!</p><p>On the Sunday, we took a trip up to the castle and palaces - everything about this was amazing, the buildings, the view, the history and the architecture was some of the most amazing things I have seen. </p><p>On the last day, we went to the communist museum, which was quite emotional and informative, but it did give an interesting insight to the history of Czech. </p><p>There was a random converted warehouse, where we played Minigolf and other games (Emma didn't like playing with me as I tend to take games too seriously, oops!</p><p>The money conversion was rather confusing, 1:30, but it wasn't a huge issue </p><p>All in all, a fantastic holiday <br/></p>"
+      },
+      {
+        "type": "gallery",
+        "images": [
+          "/__l5e/assets-v1/6ed8e3ff-8ceb-406a-815f-5130ab41292c/80d57d217738e6c9.jpg",
+          "/__l5e/assets-v1/fff73bef-2938-41c8-a5cb-b6e837ec346e/ca4a2e7f50e28f7b.jpg",
+          "/__l5e/assets-v1/087fa574-f047-4fac-bb9b-cb8c57503f4d/b97eb1da0ab7551c.jpg",
+          "/__l5e/assets-v1/1a86b8de-32da-43cb-808c-a0c4eebcfbf3/c686afde05c23401.jpg",
+          "/__l5e/assets-v1/6f243ffc-d0b9-4cee-a92f-7f9fa209b439/6abf18cbb2b4ff9d.jpg",
+          "/__l5e/assets-v1/f4de7a55-6218-4859-bb8e-fb98da01e1ec/d51f67b0a560c409.jpg",
+          "/__l5e/assets-v1/05839763-066f-4bc8-b885-2e0ebedd0bbb/90fad957a0e10f8f.jpg",
+          "/__l5e/assets-v1/ce2ffcab-8942-45bc-a1ca-d0ee3f0241c4/c20b5f6311ff31d6.jpg",
+          "/__l5e/assets-v1/2917079b-2838-4726-af1e-e8f313dd2953/19f1d217e9a37c52.jpg",
+          "/__l5e/assets-v1/70fbf517-bb65-4b8c-94f8-1c54dc5bdc9a/77c58958692a7c98.jpg",
+          "/__l5e/assets-v1/665527a0-e83e-43d0-8a5c-7ce2234290b3/41b2517f5c32a3aa.jpg",
+          "/__l5e/assets-v1/75dba35f-9fae-4bab-b1e8-b32b38e7b672/d54042fb592cf924.jpg",
+          "/__l5e/assets-v1/3ae4ba95-b911-419b-83d3-11a15cd3cd80/3065d2523507a1c6.jpg",
+          "/__l5e/assets-v1/004cd55e-e2cf-4be1-94be-eaaf54cee620/2051f5737624cd1b.jpg",
+          "/__l5e/assets-v1/319b2560-bc5f-4874-a092-61cd83b556ae/dfab052dd4a90e39.jpg",
+          "/__l5e/assets-v1/8c3492ed-7d47-4d66-86fe-55037bb8ea3c/72c3aaade92e02a4.jpg",
+          "/__l5e/assets-v1/1166f5d8-885b-4762-bbe6-67499f1a32e3/247e2ec4d1f3b805.jpg",
+          "/__l5e/assets-v1/2530118a-f0d1-47aa-9c3a-6ed909a1677f/4cfa275f64aa913b.jpg",
+          "/__l5e/assets-v1/ec441bc3-0dea-492f-99ed-f15a86a57397/df67ea7464f0273f.jpg",
+          "/__l5e/assets-v1/9a78c788-c68d-4af4-bbd5-f8f737f13d6d/03e08a76e288e829.jpg"
+        ]
+      }
+    ],
+    "slug": "prague",
+    "country": "Czech Republic",
+    "region": "Europe",
+    "places": "Prague, Municipal House",
+    "kind": "travel",
+    "dateISO": "2016-09-25",
+    "year": "2016",
+    "text": "Emma and I had booked a trip to Prague for her birthday in September. We travelled up the night before, stayed at her parents house - her family were lovely. 3am alarm - drive to stansted - and we had a very swift visit to the lounge - we were very tired! Arriving in prague, it was spectacular - we arrived fairly early, so we had a nap on our stunning hotel, then we ventured around the city in the afternoon. I've never been so awestruck with architecture - the city was amazing! Throughout our time in prague, we went to the orchestra to listen to The Four Seasons, in Municipal House which was in the gorgeous We took an afternoon peddle on a peddelo on the river, which was very relaxing and hot (30degs most of the holiday) We had some drinking time, where we went to a bar called Coyote, where we danced until early hours - that was fun! On the Sunday, we took a trip up to the castle and palaces - everything about this was amazing, the buildings, the view, the history and the architecture was some of the most amazing things I have seen. On the last day, we went to the communist museum, which was quite emotional and informative, but it did give an interesting insight to the history of Czech. There was a random converted warehouse, where we played Minigolf and other games (Emma didn't like playing with me as I tend to take games too seriously, oops! The money conversion was rather confusing, 1:30, but it wasn't a huge issue All in all, a fantastic holiday",
+    "excerpt": "Emma and I had booked a trip to Prague for her birthday in September. We travelled up the night before, stayed at her parents house - her family were lovely. 3am alarm - drive to stansted - and we had a very swift visit ",
+    "photoCount": 20,
+    "cover": "/__l5e/assets-v1/6ed8e3ff-8ceb-406a-815f-5130ab41292c/80d57d217738e6c9.jpg",
+    "coverAlt": "Prague, Czech Republic — original travel photograph"
+  },
+  {
+    "id": "blog-post-608776800527165292",
+    "title": "Benidorm, Spain",
+    "path": "/blog/benidorm-2016-with-kara",
+    "date": "7/9/2016",
+    "category": "travel",
+    "blocks": [
+      {
+        "type": "text",
+        "html": "<p>Kara and I had booked to go to Benidorm earlier in the year, mainly for the social and sun element. <br/>The flight was around 6pm on the sunday. We got to the airport in horrendous time, as the roads were closed and we were diverted. Nevermind! </p><p>Uneventful plane journey, and got to Costa Blanca airport, and waited around for the transfer! - Arrived at our hotel around midnight!</p><p>The hotel was amazing, perfectly situated in the centre of all the action, as well as the hotel itself being amazing - from the room to the pool to the bar and entertainment. </p><p>The Euro 2016 games were happening that week so there was a lot going on! We spend most of the time, generally, by the pool during the day (I was shade bathing of course) but chatting to other groups and making friends. Lots of banter and lots of alcohol! Kara and I pretty much went the entire week without buying a drink! ha!</p><p>We watch the football and met some great people! We went to some live music bars which were amazing, as well as watched some really random shows (sex show for one - don't ask, plus a naked magic show - only in benidorm, right?), We also went clubbing a few nights! - my liver felt like it gave up on my by the end haha! </p><p>6am flight on the saturday morning on the way home, which was exhausting and lonnggg, but i slept on the bus and plane!<br/>Overall, the holiday was excellent, but I do feel too old to drink that much for a week! ha! <br/></p>"
+      },
+      {
+        "type": "gallery",
+        "images": [
+          "/__l5e/assets-v1/2dc9deb2-d83d-4592-833a-49f1d3834300/2a7f3e678ae7a805.jpg",
+          "/__l5e/assets-v1/17d4eb90-e495-4003-9ae7-b44b90352e57/b23a908b07ce79a2.jpg",
+          "/__l5e/assets-v1/8c2ca7b7-4547-42d5-84e6-fff9064b4b4a/9698c8cd99a589d8.jpg",
+          "/__l5e/assets-v1/dfacad89-3206-4d02-81e0-b5dad42b4781/0e0511178dd19dcd.jpg",
+          "/__l5e/assets-v1/2ddc7114-0205-453b-9cef-87190c17b29e/09523dbe5309a5a7.jpg",
+          "/__l5e/assets-v1/f2241933-81dd-40f8-9034-53414fe83fd0/2476ebee9d724bb7.jpg",
+          "/__l5e/assets-v1/7c7acc61-77a0-4898-a314-c027fbd3e602/ebc75622d7e3e18e.jpg",
+          "/__l5e/assets-v1/b2e68258-a1ee-4b5e-b63e-1df4c16be2d7/fd027edf0c43ddff.jpg",
+          "/__l5e/assets-v1/f14a738b-55cf-45e1-bd53-dfd7f0eebfe0/69fb242cdffde141.jpg"
+        ]
+      }
+    ],
+    "slug": "benidorm-2016-with-kara",
+    "country": "Spain",
+    "region": "Europe",
+    "places": "Benidorm, Costa Blanca",
+    "kind": "travel",
+    "dateISO": "2016-07-09",
+    "year": "2016",
+    "text": "Kara and I had booked to go to Benidorm earlier in the year, mainly for the social and sun element. The flight was around 6pm on the sunday. We got to the airport in horrendous time, as the roads were closed and we were diverted. Nevermind! Uneventful plane journey, and got to Costa Blanca airport, and waited around for the transfer! - Arrived at our hotel around midnight! The hotel was amazing, perfectly situated in the centre of all the action, as well as the hotel itself being amazing - from the room to the pool to the bar and entertainment. The Euro 2016 games were happening that week so there was a lot going on! We spend most of the time, generally, by the pool during the day (I was shade bathing of course) but chatting to other groups and making friends. Lots of banter and lots of alcohol! Kara and I pretty much went the entire week without buying a drink! ha! We watch the football and met some great people! We went to some live music bars which were amazing, as well as watched some really random shows (sex show for one - don't ask, plus a naked magic show - only in benidorm, right?), We also went clubbing a few nights! - my liver felt like it gave up on my by the end haha! 6am flight on the saturday morning on the way home, which was exhausting and lonnggg, but i slept on the bus and plane! Overall, the holiday was excellent, but I do feel too old to drink that much for a week! ha!",
+    "excerpt": "Kara and I had booked to go to Benidorm earlier in the year, mainly for the social and sun element. The flight was around 6pm on the sunday. We got to the airport in horrendous time, as the roads were closed and we were ",
+    "photoCount": 9,
+    "cover": "/__l5e/assets-v1/2dc9deb2-d83d-4592-833a-49f1d3834300/2a7f3e678ae7a805.jpg",
+    "coverAlt": "Benidorm, Spain — original travel photograph"
   },
   {
     "id": "blog-post-590482133291856265",
@@ -2717,6 +3193,192 @@
     "cover": "/__l5e/assets-v1/610d833e-cd24-4795-8166-5d5b8ca51f9b/batch2-b21edce6b1a077e6.jpg",
     "coverAlt": "Reykjavík, Iceland — original travel photograph",
     "series": "iceland-2015",
+    "seriesOrder": 1
+  },
+  {
+    "id": "blog-post-538969882437829853",
+    "title": "Berlin Airport, Germany",
+    "path": "/blog/day-82-back-to-the-uk",
+    "date": "6/20/2015",
+    "category": "travel",
+    "blocks": [
+      {
+        "type": "text",
+        "html": "<p>After packing and doing the assessment (which I passed, yay), the UK bunch traveled back to the Berlin Airport. <br/>The weather was pretty dreadful. It was hugs all around when we left which was nice. Such a nice group of people!!</p><p>Unfortunately, when we arrived at the airport, we weren't able to check in the bags until 2hrs before the flight, which meant Maria and I waited in the tiny coffee area. Not very well organised. </p><p>The customs were also disjoined, and nothing really seemed to run smoothly. </p><p>The airport was small, limited food areas and no seating really. </p><p>After the smooth, uneventful plane journey, the customs was irritating due to electronic passport border. </p><p>Got to the skyline hotel, which was next to an indian restaurant. It was irritating that you had to phone at reception but the room is comfortable enough. </p><p>We then met Tom, Claire and Rachel in Stortford. First at baroosh, then at Unico for food. Banter and convo flowed!! such a great evening. I ordered Chicken in bacon, and bruschetta. It was delish.</p><p>Nice relaxing morning tomo!! No need to wake early</p><p>SOTD: Oasis, Dont look back in <u>anger</u></p>"
+      },
+      {
+        "type": "gallery",
+        "images": [
+          "/__l5e/assets-v1/01db6662-8216-49eb-ab7f-3c7ae5aaea00/b2c3fbed47594462.jpg"
+        ]
+      },
+      {
+        "type": "gallery",
+        "images": [
+          "/__l5e/assets-v1/23e43be0-9cc1-40d9-85a9-6224bdfa2638/689d05c2dcebd472.jpg"
+        ]
+      }
+    ],
+    "slug": "day-82-back-to-the-uk",
+    "country": "Germany",
+    "region": "Europe",
+    "places": "Berlin, Stansted, Bishop’s Stortford",
+    "kind": "travel",
+    "dateISO": "2015-06-20",
+    "year": "2015",
+    "text": "After packing and doing the assessment (which I passed, yay), the UK bunch traveled back to the Berlin Airport. The weather was pretty dreadful. It was hugs all around when we left which was nice. Such a nice group of people!! Unfortunately, when we arrived at the airport, we weren't able to check in the bags until 2hrs before the flight, which meant Maria and I waited in the tiny coffee area. Not very well organised. The customs were also disjoined, and nothing really seemed to run smoothly. The airport was small, limited food areas and no seating really. After the smooth, uneventful plane journey, the customs was irritating due to electronic passport border. Got to the skyline hotel, which was next to an indian restaurant. It was irritating that you had to phone at reception but the room is comfortable enough. We then met Tom, Claire and Rachel in Stortford. First at baroosh, then at Unico for food. Banter and convo flowed!! such a great evening. I ordered Chicken in bacon, and bruschetta. It was delish. Nice relaxing morning tomo!! No need to wake early SOTD: Oasis, Dont look back in anger",
+    "excerpt": "After packing and doing the assessment (which I passed, yay), the UK bunch traveled back to the Berlin Airport. The weather was pretty dreadful. It was hugs all around when we left which was nice. Such a nice group of pe",
+    "photoCount": 2,
+    "cover": "/__l5e/assets-v1/01db6662-8216-49eb-ab7f-3c7ae5aaea00/b2c3fbed47594462.jpg",
+    "coverAlt": "Berlin Airport, Germany — original travel photograph",
+    "series": "berlin-2015",
+    "seriesOrder": 6
+  },
+  {
+    "id": "blog-post-457073817534767745",
+    "title": "Berlin, Germany",
+    "path": "/blog/day-81-veltins",
+    "date": "6/18/2015",
+    "category": "travel",
+    "blocks": [
+      {
+        "type": "text",
+        "html": "<p>Again,  today was pretty boring. </p><p>However training was excellent today. I learnt a lot and understood it all. Revised in the evening with the UK lot and understood it. woop! #progress</p><p>For lunch I had beef stroganoff and vegetable lasagne. </p><p>I met up with the UK lot in the evening to revise, after running the 6 flights of stairs as the gym was full. </p><p>After that, I met up with the Dutch guys and Viktor for a drink. I drank Veltins lager. Very nice. </p><p>The conversation was excellent and I enjoyed it all. </p><p>Going home tomo, so packing and good nights sleep! !</p><p>SOTD : Robbie Williams,  Advertising Space</p><p></p>"
+      }
+    ],
+    "slug": "day-81-veltins",
+    "country": "Germany",
+    "region": "Europe",
+    "places": "Berlin",
+    "kind": "travel",
+    "dateISO": "2015-06-18",
+    "year": "2015",
+    "text": "Again,  today was pretty boring. However training was excellent today. I learnt a lot and understood it all. Revised in the evening with the UK lot and understood it. woop! #progress For lunch I had beef stroganoff and vegetable lasagne. I met up with the UK lot in the evening to revise, after running the 6 flights of stairs as the gym was full. After that, I met up with the Dutch guys and Viktor for a drink. I drank Veltins lager. Very nice. The conversation was excellent and I enjoyed it all. Going home tomo, so packing and good nights sleep! ! SOTD : Robbie Williams,  Advertising Space",
+    "excerpt": "Again,  today was pretty boring. However training was excellent today. I learnt a lot and understood it all. Revised in the evening with the UK lot and understood it. woop! #progress For lunch I had beef stroganoff and v",
+    "photoCount": 0,
+    "cover": "",
+    "coverAlt": "Berlin, Germany — original travel photograph",
+    "series": "berlin-2015",
+    "seriesOrder": 5
+  },
+  {
+    "id": "blog-post-153053123340189744",
+    "title": "Berlin Underground, Germany",
+    "path": "/blog/day-80-underground",
+    "date": "6/17/2015",
+    "category": "travel",
+    "blocks": [
+      {
+        "type": "text",
+        "html": "<p>Not a huge amount of new things happened today. Had something called Red Fish for lunch. </p><p>We had training at the HQ this afternoon so had to navigate the tubes. it was like a combo of Londons DLR and underground. Apart from it being in german it was nicer to change stations. </p><p>The HQ was awesome. Got to use some products and had a production tour!</p><p>The weather was lush, so enjoyed some rays at lunch!</p><p>Ended up spending the rest of the evening in my room chilling. Was very tired. </p><p>SOTD : Sound of the underground, girls aloud. </p>"
+      }
+    ],
+    "slug": "day-80-underground",
+    "country": "Germany",
+    "region": "Europe",
+    "places": "Berlin",
+    "kind": "travel",
+    "dateISO": "2015-06-17",
+    "year": "2015",
+    "text": "Not a huge amount of new things happened today. Had something called Red Fish for lunch. We had training at the HQ this afternoon so had to navigate the tubes. it was like a combo of Londons DLR and underground. Apart from it being in german it was nicer to change stations. The HQ was awesome. Got to use some products and had a production tour! The weather was lush, so enjoyed some rays at lunch! Ended up spending the rest of the evening in my room chilling. Was very tired. SOTD : Sound of the underground, girls aloud.",
+    "excerpt": "Not a huge amount of new things happened today. Had something called Red Fish for lunch. We had training at the HQ this afternoon so had to navigate the tubes. it was like a combo of Londons DLR and underground. Apart fr",
+    "photoCount": 0,
+    "cover": "",
+    "coverAlt": "Berlin Underground, Germany — original travel photograph",
+    "series": "berlin-2015",
+    "seriesOrder": 4
+  },
+  {
+    "id": "blog-post-610886409698397768",
+    "title": "White Trash, Berlin",
+    "path": "/blog/day-79-white-trash",
+    "date": "6/16/2015",
+    "category": "travel",
+    "blocks": [
+      {
+        "type": "text",
+        "html": "<p>Struggle to get up again this morning. birds woke me up early, then there was building work at 7. grr!</p><p>Training was good today. The trainer did spend a lot of time talking about areas of zeiss that I don't think I need to know. But most of it made sense. </p><p>I just had cereal, then sausage, bacon and scrambled egg for breakfast. Small cakes for tea break. Then I had chicken for lunch. </p><p>After training, we set off to Berlin with the group. We stopped off for some pictures. Then we descended on a very quirky restaurant called White Trash. the deco was designed like a junk yard. And the menu was named using sex and fuck a lot. quite funny. </p><p>We sat next to the Dutch colleagues. Marcel and Jorgan. Both were hilarious and great convo. I ordered Pulled Beef with sweet potato fries. And ordered a german beer. It was all rather delicious!!</p><p>After a lot of random chat and banter, we caught a bus back,  accidentally leaving 5 colleagues behind. oops. </p><p>But it was a great evening and really enjoyed everyone's company!!</p><p>I then managed to watch an episode of One Piece. The PRA guys recommended it, it was quite random but I'll watch a few more!!</p><p>SOTD : Blondie, Maria</p>"
+      },
+      {
+        "type": "gallery",
+        "images": [
+          "/__l5e/assets-v1/79f51dd7-d79f-4926-a286-8fb68d5067af/74638b00db26afa3.jpg"
+        ]
+      },
+      {
+        "type": "gallery",
+        "images": [
+          "/__l5e/assets-v1/8be6f2d9-086f-429b-bf1a-2fbefa999a62/06bcdd355edbca38.jpg"
+        ]
+      }
+    ],
+    "slug": "day-79-white-trash",
+    "country": "Germany",
+    "region": "Europe",
+    "places": "Berlin, White Trash",
+    "kind": "travel",
+    "dateISO": "2015-06-16",
+    "year": "2015",
+    "text": "Struggle to get up again this morning. birds woke me up early, then there was building work at 7. grr! Training was good today. The trainer did spend a lot of time talking about areas of zeiss that I don't think I need to know. But most of it made sense. I just had cereal, then sausage, bacon and scrambled egg for breakfast. Small cakes for tea break. Then I had chicken for lunch. After training, we set off to Berlin with the group. We stopped off for some pictures. Then we descended on a very quirky restaurant called White Trash. the deco was designed like a junk yard. And the menu was named using sex and fuck a lot. quite funny. We sat next to the Dutch colleagues. Marcel and Jorgan. Both were hilarious and great convo. I ordered Pulled Beef with sweet potato fries. And ordered a german beer. It was all rather delicious!! After a lot of random chat and banter, we caught a bus back,  accidentally leaving 5 colleagues behind. oops. But it was a great evening and really enjoyed everyone's company!! I then managed to watch an episode of One Piece. The PRA guys recommended it, it was quite random but I'll watch a few more!! SOTD : Blondie, Maria",
+    "excerpt": "Struggle to get up again this morning. birds woke me up early, then there was building work at 7. grr! Training was good today. The trainer did spend a lot of time talking about areas of zeiss that I don't think I need t",
+    "photoCount": 2,
+    "cover": "/__l5e/assets-v1/79f51dd7-d79f-4926-a286-8fb68d5067af/74638b00db26afa3.jpg",
+    "coverAlt": "White Trash, Berlin — original travel photograph",
+    "series": "berlin-2015",
+    "seriesOrder": 3
+  },
+  {
+    "id": "blog-post-259580562986423195",
+    "title": "Berlin, Germany",
+    "path": "/blog/day-78-training-begins",
+    "date": "6/15/2015",
+    "category": "travel",
+    "blocks": [
+      {
+        "type": "text",
+        "html": "<p>Really didn't want to wake up to the alarm this morning. I showered and met Gordon and Maria for breakfast. Very continental; I had cold meats, croissant and some granola. </p><p>Training started. We were in a meeting room. 20 of us. All from across Europe and Russia. It was nice to see such a mix. I was clearly the newest person here, as it is my first day. </p><p>The training was intense and I struggled with some of it. Very glad that I had some great colleagues around to help. </p><p>We had two breaks and lunch. Lunch, I had some fish and salad. Very nice. And the breaks offered cakes, cookies and icecream. Appropriate considering how hot it was. </p><p>After the intense training, I went back to my room and needed to clear my head for a bit. Went to the gym and did some weights. I then decided to go and venture out and order what my new boss recommended: German sausage, curry and chips. </p><p>It was rather yum. As I sat outside to eat, I met up with 3 of the italians from my course. I actually knew one from my time at Seltek. Crazy. We chatted for about an hour, then I headed in to chill for a bit. </p><p>Just about to update my linkedin now, before hitting the land of nod for a lonngg day tomorrow. </p><p>SOTD: Slight mad, Queen. </p><p></p>"
+      }
+    ],
+    "slug": "day-78-training-begins",
+    "country": "Germany",
+    "region": "Europe",
+    "places": "Berlin",
+    "kind": "travel",
+    "dateISO": "2015-06-15",
+    "year": "2015",
+    "text": "Really didn't want to wake up to the alarm this morning. I showered and met Gordon and Maria for breakfast. Very continental; I had cold meats, croissant and some granola. Training started. We were in a meeting room. 20 of us. All from across Europe and Russia. It was nice to see such a mix. I was clearly the newest person here, as it is my first day. The training was intense and I struggled with some of it. Very glad that I had some great colleagues around to help. We had two breaks and lunch. Lunch, I had some fish and salad. Very nice. And the breaks offered cakes, cookies and icecream. Appropriate considering how hot it was. After the intense training, I went back to my room and needed to clear my head for a bit. Went to the gym and did some weights. I then decided to go and venture out and order what my new boss recommended: German sausage, curry and chips. It was rather yum. As I sat outside to eat, I met up with 3 of the italians from my course. I actually knew one from my time at Seltek. Crazy. We chatted for about an hour, then I headed in to chill for a bit. Just about to update my linkedin now, before hitting the land of nod for a lonngg day tomorrow. SOTD: Slight mad, Queen.",
+    "excerpt": "Really didn't want to wake up to the alarm this morning. I showered and met Gordon and Maria for breakfast. Very continental; I had cold meats, croissant and some granola. Training started. We were in a meeting room. 20 ",
+    "photoCount": 0,
+    "cover": "",
+    "coverAlt": "Berlin, Germany — original travel photograph",
+    "series": "berlin-2015",
+    "seriesOrder": 2
+  },
+  {
+    "id": "blog-post-891118880994016795",
+    "title": "Berlin, Germany",
+    "path": "/blog/day-77-berlin",
+    "date": "6/15/2015",
+    "category": "travel",
+    "blocks": [
+      {
+        "type": "text",
+        "html": "<p>Set my alarm for 7am. Way too early for a sunday, especially since I was still fragile from my leaving do. </p><p>Sorted out my stuff and headed to Stansted. I left at about 8,30 and arrived at the meet and greet car park. A little disorganised but got my car parked up and headed into the airport at around 12. </p><p>The security took ages, and by the time I got through, bought a sandwich, they were announcing the flight gate. I took the tube to the gate, where we waited for a about half an hour to get on the plane. I was in row 16, which was the emergency door seats. I was in the middle, with plenty of foot room, but I had to store away my bag which was a headache. I slept most of the journey, as well as doing some catch up revision for tomorrow. </p><p>Arriving at Berlin on time, the security was fast. I went out into the arrivals area to wait for Gordon, one of my colleagues that is training the same time. I went to a little cafe and ordered a tea and yogurt. The tea was earl grey though,.. bleughh. </p><p>I waited about an hour, as Gordon had checked in luggage, When I did eventually meet him, it was banter galore! Scottish with a very dry sense of abusive humour! Just my cup of tea. <br/>We caught a taxi together to the hotel. He was giving me some good info and we built a good rapport, </p><p>The hotel was very business-esk. The room was decorated in a red and brown theme but very nice. The wifi however, is the bane of my trip! Its a voucher code for every 100mb with a speed of 512kb/s download and 125kb/s upload. Kill me now! </p><p>After dropping the stuff off in the room, I went to visit the gym.. a small room with some weights and a treadmill. Not the best tbh. <br/><span><br/></span><br/><span>Gordon and I went for a walk around the area... its sunday so most things were closed. and we were a little while off the city center. </span><br/><span><br/></span><br/><span><span>We ended up having food in the </span>restaurant (corn fed chicken,. yum) and we chatted. It was nice to get a good insight into things. Later, one of the other girls, Maria met us. She was a hell of a laugh and very crude. I like her very much. </span><br/><span><br/></span><br/><span>Went back to the room around 9.30 and chilled for a while. </span><br/><span><br/></span><br/>Lets get ready for a hard sesh of training tomorrow!!</p><p>Song of the day: Taylor Swift, Bad Blood<br/><span><br/></span><br/><span>  </span></p>"
+      }
+    ],
+    "slug": "day-77-berlin",
+    "country": "Germany",
+    "region": "Europe",
+    "places": "Berlin",
+    "kind": "travel",
+    "dateISO": "2015-06-15",
+    "year": "2015",
+    "text": "Set my alarm for 7am. Way too early for a sunday, especially since I was still fragile from my leaving do. Sorted out my stuff and headed to Stansted. I left at about 8,30 and arrived at the meet and greet car park. A little disorganised but got my car parked up and headed into the airport at around 12. The security took ages, and by the time I got through, bought a sandwich, they were announcing the flight gate. I took the tube to the gate, where we waited for a about half an hour to get on the plane. I was in row 16, which was the emergency door seats. I was in the middle, with plenty of foot room, but I had to store away my bag which was a headache. I slept most of the journey, as well as doing some catch up revision for tomorrow. Arriving at Berlin on time, the security was fast. I went out into the arrivals area to wait for Gordon, one of my colleagues that is training the same time. I went to a little cafe and ordered a tea and yogurt. The tea was earl grey though,.. bleughh. I waited about an hour, as Gordon had checked in luggage, When I did eventually meet him, it was banter galore! Scottish with a very dry sense of abusive humour! Just my cup of tea. We caught a taxi together to the hotel. He was giving me some good info and we built a good rapport, The hotel was very business-esk. The room was decorated in a red and brown theme but very nice. The wifi however, is the bane of my trip! Its a voucher code for every 100mb with a speed of 512kb/s download and 125kb/s upload. Kill me now! After dropping the stuff off in the room, I went to visit the gym.. a small room with some weights and a treadmill. Not the best tbh. Gordon and I went for a walk around the area... its sunday so most things were closed. and we were a little while off the city center. We ended up having food in the restaurant (corn fed chicken,. yum) and we chatted. It was nice to get a good insight into things. Later, one of the other girls, Maria met us. She was a hell of a laugh and very crude. I like her very much. Went back to the room around 9.30 and chilled for a while. Lets get ready for a hard sesh of training tomorrow!! Song of the day: Taylor Swift, Bad Blood",
+    "excerpt": "Set my alarm for 7am. Way too early for a sunday, especially since I was still fragile from my leaving do. Sorted out my stuff and headed to Stansted. I left at about 8,30 and arrived at the meet and greet car park. A li",
+    "photoCount": 0,
+    "cover": "",
+    "coverAlt": "Berlin, Germany — original travel photograph",
+    "series": "berlin-2015",
     "seriesOrder": 1
   },
   {
