@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AclDothtmlRouteImport } from './routes/acl[.]html'
 import { Route as PlacesRouteImport } from './routes/places'
+import { Route as ReflectionsRouteImport } from './routes/reflections'
 import { Route as TimelineRouteImport } from './routes/timeline'
 import { Route as AclSlugRouteImport } from './routes/acl.$slug'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
@@ -32,6 +33,11 @@ const AclDothtmlRoute = AclDothtmlRouteImport.update({
 const PlacesRoute = PlacesRouteImport.update({
   id: '/places',
   path: '/places',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ReflectionsRoute = ReflectionsRouteImport.update({
+  id: '/reflections',
+  path: '/reflections',
   getParentRoute: () => rootRouteImport,
 } as any)
 const TimelineRoute = TimelineRouteImport.update({
@@ -69,6 +75,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/acl.html': typeof AclDothtmlRoute
   '/places': typeof PlacesRoute
+  '/reflections': typeof ReflectionsRoute
   '/timeline': typeof TimelineRoute
   '/acl/$slug': typeof AclSlugRoute
   '/blog/$slug': typeof BlogSlugRoute
@@ -80,6 +87,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/acl.html': typeof AclDothtmlRoute
   '/places': typeof PlacesRoute
+  '/reflections': typeof ReflectionsRoute
   '/timeline': typeof TimelineRoute
   '/acl/$slug': typeof AclSlugRoute
   '/blog/$slug': typeof BlogSlugRoute
@@ -92,6 +100,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/acl.html': typeof AclDothtmlRoute
   '/places': typeof PlacesRoute
+  '/reflections': typeof ReflectionsRoute
   '/timeline': typeof TimelineRoute
   '/acl/$slug': typeof AclSlugRoute
   '/blog/$slug': typeof BlogSlugRoute
@@ -105,6 +114,7 @@ export interface FileRouteTypes {
     | '/'
     | '/acl.html'
     | '/places'
+    | '/reflections'
     | '/timeline'
     | '/acl/$slug'
     | '/blog/$slug'
@@ -116,6 +126,7 @@ export interface FileRouteTypes {
     | '/'
     | '/acl.html'
     | '/places'
+    | '/reflections'
     | '/timeline'
     | '/acl/$slug'
     | '/blog/$slug'
@@ -127,6 +138,7 @@ export interface FileRouteTypes {
     | '/'
     | '/acl.html'
     | '/places'
+    | '/reflections'
     | '/timeline'
     | '/acl/$slug'
     | '/blog/$slug'
@@ -139,6 +151,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AclDothtmlRoute: typeof AclDothtmlRoute
   PlacesRoute: typeof PlacesRoute
+  ReflectionsRoute: typeof ReflectionsRoute
   TimelineRoute: typeof TimelineRoute
   AclSlugRoute: typeof AclSlugRoute
   BlogSlugRoute: typeof BlogSlugRoute
@@ -168,6 +181,13 @@ declare module '@tanstack/react-router' {
       path: '/places'
       fullPath: '/places'
       preLoaderRoute: typeof PlacesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/reflections': {
+      id: '/reflections'
+      path: '/reflections'
+      fullPath: '/reflections'
+      preLoaderRoute: typeof ReflectionsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/timeline': {
@@ -219,6 +239,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AclDothtmlRoute: AclDothtmlRoute,
   PlacesRoute: PlacesRoute,
+  ReflectionsRoute: ReflectionsRoute,
   TimelineRoute: TimelineRoute,
   AclSlugRoute: AclSlugRoute,
   BlogSlugRoute: BlogSlugRoute,
