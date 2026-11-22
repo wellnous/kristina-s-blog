@@ -30,7 +30,7 @@ describe("Batch 3 catalogue", () => {
   it("retains the original UK activity story URL and photographs", () => {
     const entry = journalStories.find(e => e.slug === "why-do-i-do-these-things");
     expect(entry?.path).toBe("/blog/why-do-i-do-these-things");
-    expect(entry?.photoCount).toBe(4);
+    expect(entry?.photoCount).toBe(7);
   });
   it("retains all ten concert and glamping photographs in source order", () => {
     const entry = journalStories.find(e => e.slug === "concerts-and-glamping");
