@@ -3,9 +3,9 @@
 - [x] Keep both reflections on a separate Reflections page, outside travel browsing and timeline; rename UK Active Ventures.
 - [x] Repair Concerts and Glamping chapters and spacing, preserving writing and photos.
 - [x] Verify combined batch on desktop and phone.
-- [ ] Batch 4: import remaining UK adventures, Edinburgh and Guernsey with original photos.
-- [ ] Add nine uploaded South Africa & Zimbabwe photographs in their original order, retaining the complete writing.
-- [ ] Verify Batch 4 search, stories and photographs on desktop and phone.
+- [x] Batch 4: import remaining UK adventures, Edinburgh and Guernsey with original photos.
+- [x] Add nine uploaded South Africa & Zimbabwe photographs in their original order, retaining the complete writing.
+- [x] Verify Batch 4 search, stories and photographs on desktop and phone.
 - [x] Batch 2: import five Iceland and six Rome entries, with original photos and typo-only proofreading.
 - [x] Combine Bulgaria skiing into one story and simplify travel titles to places or attractions while retaining old links.
 - [x] Verify Batch 2 search, individual trip navigation, Bulgaria anchors and photo viewing on desktop and phone.
