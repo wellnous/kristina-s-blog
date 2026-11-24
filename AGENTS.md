@@ -40,3 +40,4 @@ use the editor.
 - Derive reading anchors from catalogue blocks and explicit series order from the original trip sequence; navigation stays deterministic without changing the writing or treating publication dates as trip-day order.
 - Keep merged-story aliases in the catalogue and redirect former slugs to their original chapter anchors; consolidated trips remain reachable through old links.
 - Separate journal story lookup from browsing collections; category-specific lists must not break original story URLs.
+- Split destination series at original content-block boundaries with explicit trip order and a legacy-route redirect; this preserves narrative and gallery ownership without inventing travel dates.

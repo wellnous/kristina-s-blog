@@ -1,4 +1,6 @@
 # Kristina's Blog
+- [x] Split Kerala into six city-led stories, combining arrival with Kochin and Trivandrum with the journey home; preserve writing and photographs.
+- [x] Verify Kerala search, trip navigation, original-link redirect and photo viewing on desktop and phone.
 - [x] Batch 3: import European city breaks and six individual Berlin posts with original photos and typo-only proofreading.
 - [x] Keep both reflections on a separate Reflections page, outside travel browsing and timeline; rename UK Active Ventures.
 - [x] Repair Concerts and Glamping chapters and spacing, preserving writing and photos.
