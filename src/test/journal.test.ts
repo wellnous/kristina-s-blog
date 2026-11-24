@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { filterEntries, journal, travelEntries, recoveryEntries, tripEntries, storySections } from "@/data/journal";
 describe("Original journal", () => {
-  it("retains original adventures and all four imported batches outside reflections", () => { expect(travelEntries).toHaveLength(64); });
+  it("retains original adventures, all four imported batches and six Kerala chapters outside reflections", () => { expect(travelEntries).toHaveLength(69); });
   it("retains all 18 ACL entries", () => { expect(recoveryEntries).toHaveLength(18); });
   it("keeps original, imported and nine uploaded photographs", () => { expect(journal.reduce((sum,e)=>sum+e.photoCount,0)).toBe(676); });
   it("keeps all six Canada posts separate and in original trip order", () => {
@@ -26,8 +26,8 @@ describe("Original journal", () => {
     expect(storySections(entry)).toHaveLength(entry.blocks.length);
     expect(storySections(entry).some(section=>section.photo)).toBe(false);
   });
-  it("finds Kerala by country", () => { expect(filterEntries(travelEntries,"India").some(e=>e.slug==="kerala-india")).toBe(true); });
-  it("finds Kerala by visited town", () => { expect(filterEntries(travelEntries,"Munnar").some(e=>e.slug==="kerala-india")).toBe(true); });
+  it("finds Kerala by country", () => { expect(filterEntries(travelEntries,"India").filter(e=>e.series==="kerala-2019")).toHaveLength(6); });
+  it("finds Kerala by visited town", () => { expect(filterEntries(travelEntries,"Munnar").some(e=>e.slug==="kerala-part-4-munnar-tea-plantations")).toBe(true); });
   it("limits results to selected country region and publication year", () => { expect(filterEntries(travelEntries,"", "Africa", "2018").map(e=>e.slug)).toEqual(["kruger-south-africa","livingstone-and-the-zambian-side-of-victoria-falls","botswana-and-chobe-national-park","victoria-falls-and-the-zambezi-river","first-stop-south-africa-to-zimbabwe"]); });
   it("does not invent Japan as a visited destination when mentioned in prose", () => { expect(travelEntries.filter(entry=>entry.country==="Japan")).toHaveLength(0); });
 });

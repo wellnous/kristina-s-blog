@@ -1,15 +1,16 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, redirect } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/blog.kerala-india.css?raw";
 import { StoryPage } from "@/components/journal";
 import { travelEntries } from "@/data/journal";
 
 export const Route = createFileRoute("/blog_/kerala-india")({
+  loader: () => { throw redirect({ to: "/blog/$slug", params: { slug: "kerala-part-1-london-to-kochin" }, statusCode: 301 }); },
   head: () => ({ meta: [{"title": "Kerala, India - Kristina's Blog"}, {"name": "description", "content": "Kristina’s travel diary and photographs from Kerala, India."}, {"property": "og:title", "content": "Kerala, India - Kristina's Blog"}, {"property": "og:description", "content": "Kristina’s travel diary and photographs from Kerala, India."}, {"property": "og:type", "content": "website"}, {"name": "twitter:card", "content": "summary_large_image"}] }),
   component: KeralaStory,
 });
 
 function KeralaStory() {
-  const entry = travelEntries.find(e => e.slug === "kerala-india");
+  const entry = travelEntries.find(e => e.slug === "kerala-part-1-london-to-kochin");
   return entry ? <StoryPage entry={entry}/> : null;
 }
 

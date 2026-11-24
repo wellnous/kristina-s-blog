@@ -32,7 +32,7 @@ export function JournalBrowser({initialMode="grid", heading="The travel journal"
 }
 
 export function JournalHome() {
- const kerala=travelEntries.find(e=>e.slug==="kerala-india");
+ const kerala=travelEntries.find(e=>e.slug==="kerala-part-4-munnar-tea-plantations");
  return <><section className="journal-hero">{kerala?.cover && <img className="hero-photo" src={kerala.cover} alt="The green tea plantations and mountains of Munnar, Kerala, photographed by Kristina" fetchPriority="high"/>}<div className="hero-shade"/><div className="hero-copy"><span className="eyebrow">A LIFE IN PLACES & MOMENTS</span><h1>Kristina’s Blog<span>.</span></h1><p>My travels, my stories.<br/>A little corner of the world, through my eyes.</p><Button asChild variant="outline" className="hero-cta"><a href="#journal">Explore the journal <ArrowDown size={16}/></a></Button></div>{kerala && <StoryLink entry={kerala} className="hero-caption"><MapPin size={15}/><span>Munnar, Kerala · India</span><ArrowRight size={16}/></StoryLink>}<span className="hero-index">01 / THE TRAVEL JOURNAL</span></section><div className="journal-intro"><Compass size={25}/><p>From a first solo trip to Budapest to the backwaters of Kerala.<br/><span>Stories from the places I’ve been, and the life in between.</span></p><span className="intro-signature">Kristina</span></div><JournalBrowser/><div className="recovery-band"><span className="eyebrow">A DIFFERENT KIND OF JOURNEY</span><h2>My ACL recovery.</h2><p>A blog for me to share my experiences of bilateral ACL surgery and the rehabilitation.</p><Button asChild variant="outline"><Link to="/acl.html">The recovery journal <ArrowRight size={16}/></Link></Button></div></>;
 }
 
