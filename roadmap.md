@@ -17,3 +17,5 @@
 - [x] Present full original stories and ACL recovery in a readable layout; correct typos only.
 - [x] Recover original and Batch 1 photographs; last skiing day had no source photos.
 - [x] Verify reading, browsing and photo viewing on desktop and phone.
+- [x] Combine Berlin, Rome and Iceland day posts into one story each with chapter headings; old day links redirect; Edinburgh already a single story.
+- [x] Fix audited duplicate-word typos and remove empty paragraph gaps.
