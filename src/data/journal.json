@@ -3444,7 +3444,7 @@
   "blocks": [
    {
     "type": "text",
-    "html": "<h2>Berlin</h2>"
+    "html": "<h2>Arriving in Berlin</h2>"
    },
    {
     "type": "text",
@@ -3452,7 +3452,7 @@
    },
    {
     "type": "text",
-    "html": "<h2>Berlin</h2>"
+    "html": "<h2>Training Begins</h2>"
    },
    {
     "type": "text",
@@ -3460,7 +3460,7 @@
    },
    {
     "type": "text",
-    "html": "<h2>White Trash, Berlin</h2>"
+    "html": "<h2>White Trash</h2>"
    },
    {
     "type": "text",
@@ -3488,7 +3488,7 @@
    },
    {
     "type": "text",
-    "html": "<h2>Berlin</h2>"
+    "html": "<h2>Veltins</h2>"
    },
    {
     "type": "text",
@@ -3496,7 +3496,7 @@
    },
    {
     "type": "text",
-    "html": "<h2>Berlin Airport</h2>"
+    "html": "<h2>Back to the UK</h2>"
    },
    {
     "type": "text",
@@ -3757,19 +3757,19 @@
    },
    {
     "slug": "day-42-stadio-olympico",
-    "anchor": "section-16"
+    "anchor": "section-15"
    },
    {
     "slug": "day-43-ad-hoc-rome",
-    "anchor": "section-22"
+    "anchor": "section-21"
    },
    {
     "slug": "day-44-imperial-rome",
-    "anchor": "section-30"
+    "anchor": "section-29"
    },
    {
     "slug": "day-45-homeward-bound",
-    "anchor": "section-36"
+    "anchor": "section-35"
    }
   ]
  }
