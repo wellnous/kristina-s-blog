@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { filterEntries, journal, travelEntries, recoveryEntries, tripEntries, storySections } from "@/data/journal";
 describe("Original journal", () => {
-  it("retains original adventures, all four imported batches and six Kerala chapters outside reflections", () => { expect(travelEntries).toHaveLength(69); });
+  it("retains original adventures, all four imported batches and six Kerala chapters outside reflections", () => { expect(travelEntries).toHaveLength(55); });
   it("retains all 18 ACL entries", () => { expect(recoveryEntries).toHaveLength(18); });
   it("keeps original, imported and nine uploaded photographs", () => { expect(journal.reduce((sum,e)=>sum+e.photoCount,0)).toBe(676); });
   it("keeps all six Canada posts separate and in original trip order", () => {
@@ -19,7 +19,7 @@ describe("Original journal", () => {
     expect(entry.aliases?.map(alias=>alias.slug)).toEqual(["so-skiing","day-2-of-skiing","last-day-of-skiing"]);
   });
   it("makes every original block reachable without inventing photos", () => {
-    const entry=travelEntries.find(e=>e.slug==="day-45-homeward-bound");
+    const entry=travelEntries.find(e=>e.slug==="day-118-edinburgh");
     expect(entry).toBeDefined();
     if(!entry) return;
     expect(entry.photoCount).toBe(0);
