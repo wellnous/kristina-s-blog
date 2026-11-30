@@ -19,3 +19,4 @@
 - [x] Verify reading, browsing and photo viewing on desktop and phone.
 - [x] Combine Berlin, Rome and Iceland day posts into one story each with chapter headings; old day links redirect; Edinburgh already a single story.
 - [x] Fix audited duplicate-word typos and remove empty paragraph gaps.
+- [x] Save all 675 journal photos as real files in public/journal so the project is self-contained for GitHub export.
