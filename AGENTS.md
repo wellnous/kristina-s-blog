@@ -36,7 +36,7 @@ use the editor.
 ## Travel journal redesign
 - Keep a static, browser-safe journal catalogue extracted from original posts; this preserves the complete writing without requiring a backend.
 - Retain captured source CSS separately and use shared reading and browsing components on the original URL paths; this keeps the redesign consistent and old links usable.
-- Store recovered original media as asset pointers and keep image order within each post; this avoids unrelated replacements and preserves narrative context.
+- Store journal photos as real files under public/journal and reference them by local path in the catalogue, keeping image order within each post; the repository stays self-contained when exported. The pointers in src/assets/journal are a CDN backup only.
 - Derive reading anchors from catalogue blocks and explicit series order from the original trip sequence; navigation stays deterministic without changing the writing or treating publication dates as trip-day order.
 - Keep merged-story aliases in the catalogue and redirect former slugs to their original chapter anchors; consolidated trips remain reachable through old links.
 - Separate journal story lookup from browsing collections; category-specific lists must not break original story URLs.
